@@ -1,0 +1,86 @@
+{
+  "about": "Kinds of trees: the log, the level and experience, the chance of a log with a bronze hatchet at level 1 of 256 and how many times that it is at 99 (`ratio`), in how many of 256 cases the tree falls after a log, and how many ticks it is gone, from and to.",
+  "licence": "CC BY-NC-SA 3.0",
+  "evidence": {
+    "module": {
+      "revision": 952,
+      "source": "wiki Module:SkillUtils/TreeData, revision 36706827; Woodcutting, revision 37329006",
+      "confidence": "DOCUMENTED"
+    },
+    "raised": {
+      "revision": 952,
+      "source": "wiki Module:SkillUtils/TreeData, revision 36706827",
+      "confidence": "UNRESOLVED",
+      "note": "The patch of 2 December 2026 (wiki Update:December 2nd Mega-Patch Notes, revision 37325537) raised the chance of ordinary logs without giving a number; this is the one from before."
+    },
+    "range": {
+      "revision": 952,
+      "source": "wiki Tree, revision 37320275, and Dead tree, revision 37329542: 35.4 to 58.8 seconds",
+      "confidence": "DOCUMENTED"
+    },
+    "oak": {
+      "revision": 952,
+      "source": "wiki Oak, revision 37339810: 13.2 seconds",
+      "confidence": "DOCUMENTED"
+    },
+    "willow": {
+      "revision": 952,
+      "source": "wiki Willow, revision 37332719: 13.2 seconds",
+      "confidence": "DOCUMENTED"
+    },
+    "teak": {
+      "revision": 952,
+      "source": "wiki Teak, revision 37328850: 13.2 seconds",
+      "confidence": "DOCUMENTED"
+    },
+    "maple": {
+      "revision": 952,
+      "source": "wiki Maple, revision 37281141: 13.2 seconds",
+      "confidence": "DOCUMENTED"
+    },
+    "acadia": {
+      "revision": 952,
+      "source": "wiki Acadia tree, revision 37328775: 13.2 seconds",
+      "confidence": "DOCUMENTED"
+    },
+    "arctic pine": {
+      "revision": 952,
+      "source": "wiki Arctic pine, revision 37295978: 13.2 seconds",
+      "confidence": "DOCUMENTED"
+    },
+    "eucalyptus": {
+      "revision": 952,
+      "source": "wiki Eucalyptus tree, revision 37295982: 13.2 seconds",
+      "confidence": "DOCUMENTED"
+    },
+    "mahogany": {
+      "revision": 952,
+      "source": "wiki Mahogany, revision 37296008: 13.2 seconds",
+      "confidence": "DOCUMENTED"
+    },
+    "yew": {
+      "revision": 952,
+      "source": "wiki Yew, revision 37281039: 15 seconds",
+      "confidence": "DOCUMENTED"
+    },
+    "magic": {
+      "revision": 952,
+      "source": "wiki Magic tree, revision 37328814",
+      "confidence": "UNRESOLVED",
+      "note": "The page gives 13.2 seconds in its table and 3 minutes in its trivia; this is the table's."
+    }
+  },
+  "records": [
+    {"kind":"tree","log":1511,"level":1,"xp":25,"chance":64,"ratio":3.125,"fell":96,"respawn":[59,98],"evidence":{"chance":"raised","respawn":"range","rest":"module"}},
+    {"kind":"oak","log":1521,"level":10,"xp":37.5,"chance":32,"ratio":3.125,"fell":32,"respawn":[22,22],"evidence":{"respawn":"oak","rest":"module"}},
+    {"kind":"willow","log":1519,"level":20,"xp":67.5,"chance":16,"ratio":3.125,"fell":32,"respawn":[22,22],"evidence":{"respawn":"willow","rest":"module"}},
+    {"kind":"teak","log":6333,"level":30,"xp":85,"chance":15,"ratio":3.125,"fell":32,"respawn":[22,22],"evidence":{"respawn":"teak","rest":"module"}},
+    {"kind":"maple","log":1517,"level":40,"xp":100,"chance":12.5,"ratio":3.125,"fell":32,"respawn":[22,22],"evidence":{"respawn":"maple","rest":"module"}},
+    {"kind":"acadia","log":40285,"level":50,"xp":80,"chance":16,"ratio":3.125,"fell":32,"respawn":[22,22],"evidence":{"respawn":"acadia","rest":"module"}},
+    {"kind":"arctic pine","log":10810,"level":54,"xp":145,"chance":8,"ratio":3.125,"fell":32,"respawn":[22,22],"evidence":{"respawn":"arctic pine","rest":"module"}},
+    {"kind":"eucalyptus","log":12581,"level":58,"xp":165,"chance":7,"ratio":3.125,"fell":32,"respawn":[22,22],"evidence":{"respawn":"eucalyptus","rest":"module"}},
+    {"kind":"mahogany","log":6332,"level":60,"xp":125,"chance":9.5,"ratio":3.125,"fell":32,"respawn":[22,22],"evidence":{"respawn":"mahogany","rest":"module"}},
+    {"kind":"yew","log":1515,"level":70,"xp":187.5,"chance":6,"ratio":3.125,"fell":32,"respawn":[25,25],"evidence":{"respawn":"yew","rest":"module"}},
+    {"kind":"magic","log":1513,"level":80,"xp":365,"chance":3,"ratio":3.125,"fell":32,"respawn":[22,22],"evidence":{"respawn":"magic","rest":"module"}}
+  ]
+}

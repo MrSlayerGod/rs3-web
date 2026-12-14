@@ -1,0 +1,18 @@
+{
+  "about": "Furnaces, anvils and forges with the metal bank: the locs with the options to deposit into it. `for` is the kind of items made there (param 7803 of the loc, as client script 2646 compares it with what an item asks for: 1 burial, 2 barbarian, 4 dragonkin, 5 Imcando).",
+  "evidence": {
+    "cache": {"revision": 952, "source": "cache 20261212: locs by option and param 7803", "confidence": "DERIVED"}
+  },
+  "records": [
+    {"name": "furnace", "kind": "furnace", "for": 0, "locs": [3994, 11010, 12809, 14921, 21303, 30510, 37651, 52574, 61330, 67465, 67467, 67995, 76293, 78111, 87353, 88492, 103642, 112701, 113261, 113265, 113266, 113273, 117393, 125137, 127312, 133385], "evidence": "cache"},
+    {"name": "anvil", "kind": "anvil", "for": 0, "locs": [22725, 49036, 78040, 78041, 88490, 92717, 112739, 113258, 113262, 113271, 125135, 127313], "evidence": "cache"},
+    {"name": "forge", "kind": "forge", "for": 0, "locs": [112738, 112740, 113259, 113260, 113263, 113264, 113272, 125136, 127311], "evidence": "cache"},
+    {"name": "burial anvil", "kind": "anvil", "for": 1, "locs": [113268], "evidence": "cache"},
+    {"name": "burial forge", "kind": "forge", "for": 1, "locs": [113267, 120051], "evidence": "cache"},
+    {"name": "barbarian anvil", "kind": "anvil", "for": 2, "locs": [113269], "evidence": "cache"},
+    {"name": "barbarian forge", "kind": "forge", "for": 2, "locs": [113270], "evidence": "cache"},
+    {"name": "dragonkin anvil", "kind": "anvil", "for": 4, "locs": [40200], "evidence": "cache"},
+    {"name": "Imcando anvil", "kind": "anvil", "for": 5, "locs": [117262], "evidence": "cache"},
+    {"name": "Imcando forge", "kind": "forge", "for": 5, "locs": [117264], "evidence": "cache"}
+  ]
+}

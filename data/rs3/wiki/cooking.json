@@ -1,0 +1,67 @@
+{
+  "about": "What burns: what it is cooked of, the burnt thing, the level from which it no longer does on a range, and the chance of not burning it at level 1 and 99, of 256: anywhere, or on a `fire` or with cooking `gauntlets` when those differ.",
+  "licence": "CC BY-NC-SA 3.0",
+  "evidence": {
+    "names": {
+      "revision": 952,
+      "source": "cache 20261212: the params of items (what each is made of) and the game's own names of them (archive 67), and wiki Burnt food, revision 37054897",
+      "confidence": "DOCUMENTED"
+    },
+    "guide": {
+      "revision": 952,
+      "source": "cache 20261212: the skill guide, structs 31224 and 33701 to 33783",
+      "confidence": "DOCUMENTED"
+    },
+    "family": {
+      "revision": 952,
+      "source": "wiki Skilling success chance, revision 37009675, with the published chances of shrimps 128/512, bread 118/492 and stew 68/392; the others are on the same line, 10 and 20 less per step, at the only step that fits the level of the guide",
+      "confidence": "DERIVED"
+    },
+    "other": {
+      "revision": 952,
+      "source": "published charts of the older version of the game (Old School), as noted in the OpenRS research (docs/skills/fishing-cooking.md); each gives exactly the level that this game's guide has",
+      "confidence": "DERIVED"
+    },
+    "new": {
+      "revision": 952,
+      "source": "wiki Update:December 2nd Mega-Patch Notes, revision 37325537",
+      "confidence": "UNRESOLVED",
+      "note": "The patch lowered these without numbers. The chance at 99 is the one from before; the one at 1 is the round number that gives the guide's level, and may be up to 3 more or less."
+    }
+  },
+  "records": [
+    {"item":315,"name":"Shrimps","raw":[317],"burnt":7954,"stops":21,"low":192,"high":512,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"new"}},
+    {"item":13433,"name":"Crayfish","raw":[13435],"burnt":13437,"stops":21,"low":192,"high":512,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"new"}},
+    {"item":319,"name":"Anchovies","raw":[321],"burnt":323,"stops":21,"low":192,"high":512,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"new"}},
+    {"item":2142,"name":"Cooked meat","raw":[2132,2134,23058,2136,12535,10816],"burnt":2146,"stops":21,"low":192,"high":512,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"new"}},
+    {"item":2140,"name":"Cooked chicken","raw":[2138],"burnt":2144,"stops":21,"low":192,"high":512,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"new"}},
+    {"item":3228,"name":"Cooked rabbit","raw":[3226],"burnt":7222,"stops":21,"low":192,"high":512,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"new"}},
+    {"item":325,"name":"Sardine","raw":[327],"burnt":369,"stops":22,"low":192,"high":492,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"new"}},
+    {"item":347,"name":"Herring","raw":[345],"burnt":357,"stops":32,"low":157,"high":472,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"new"}},
+    {"item":355,"name":"Mackerel","raw":[353],"burnt":357,"stops":41,"low":122,"high":452,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"new"}},
+    {"item":333,"name":"Trout","raw":[335],"burnt":343,"stops":49,"low":88,"high":432,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":351,"name":"Pike","raw":[349],"burnt":343,"stops":53,"low":78,"high":412,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":329,"name":"Salmon","raw":[331],"burnt":343,"stops":58,"low":68,"high":392,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":361,"name":"Tuna","raw":[359],"burnt":367,"stops":63,"low":58,"high":372,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":10136,"name":"Rainbow fish","raw":[10138],"burnt":10140,"stops":64,"low":56,"high":370,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"other"}},
+    {"item":365,"name":"Bass","raw":[363],"burnt":367,"stops":79,"low":33,"high":312,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"other"}},
+    {"item":2309,"name":"Bread","raw":[2307],"burnt":2311,"stops":37,"low":118,"high":492,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":1865,"name":"Pitta bread","raw":[1863],"burnt":1867,"stops":37,"low":118,"high":492,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":2325,"name":"Redberry pie","raw":[2321],"burnt":2329,"stops":45,"low":98,"high":452,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":2327,"name":"Meat pie","raw":[2319],"burnt":2329,"stops":53,"low":78,"high":412,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":7170,"name":"Mud pie","raw":[7168],"burnt":2329,"stops":63,"low":58,"high":372,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":2323,"name":"Apple pie","raw":[2317],"burnt":2329,"stops":63,"low":58,"high":372,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":7178,"name":"Garden pie","raw":[7176],"burnt":2329,"stops":68,"low":48,"high":352,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":7188,"name":"Fish pie","raw":[7186],"burnt":2329,"stops":74,"low":38,"high":332,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":2003,"name":"Stew","raw":[2001],"burnt":2005,"stops":58,"low":68,"high":392,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":2011,"name":"Curry","raw":[2009],"burnt":2013,"stops":74,"low":38,"high":332,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":2289,"name":"Plain pizza","raw":[2287],"burnt":2305,"stops":68,"low":48,"high":352,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":1891,"name":"Cake","raw":[1889],"burnt":1903,"stops":74,"low":38,"high":332,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":5988,"name":"Cooked sweetcorn","raw":[5986],"burnt":5990,"stops":53,"low":78,"high":412,"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"family"}},
+    {"item":339,"name":"Cod","raw":[341],"burnt":343,"stops":49,"low":88,"high":432,"fire":{"low":83,"high":422},"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"other"}},
+    {"item":379,"name":"Lobster","raw":[377],"burnt":381,"stops":74,"low":38,"high":332,"gauntlets":{"low":55,"high":368},"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"other"}},
+    {"item":373,"name":"Swordfish","raw":[371],"burnt":375,"stops":86,"low":18,"high":292,"gauntlets":{"low":30,"high":310},"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"other"}},
+    {"item":7946,"name":"Monkfish","raw":[7944],"burnt":7948,"stops":90,"low":13,"high":280,"fire":{"low":11,"high":275},"gauntlets":{"low":24,"high":290},"evidence":{"raw":"names","burnt":"names","stops":"guide","rest":"other"}},
+    {"item":385,"name":"Shark","raw":[383],"burnt":387,"stops":109,"low":1,"high":232,"fire":{"low":1,"high":202},"gauntlets":{"low":15,"high":270},"evidence":{"raw":"names","burnt":"names","stops":"other","rest":"other"}}
+  ]
+}

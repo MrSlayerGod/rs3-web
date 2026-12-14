@@ -1,0 +1,30 @@
+{
+ "about": "What a seedling in a plant pot becomes: once it is watered, and then when it grows.",
+ "evidence": {
+  "cache": {
+   "revision": 952,
+   "source": "cache 20261212: param 2655 of a watered seedling is the seedling; the seedling and its sapling have the same seed in param 4222",
+   "confidence": "DOCUMENTED"
+  }
+ },
+ "records": [
+  {"seedling": 5358, "watered": 5364, "sapling": 5370, "evidence": "cache"},
+  {"seedling": 5359, "watered": 5365, "sapling": 5371, "evidence": "cache"},
+  {"seedling": 5360, "watered": 5366, "sapling": 5372, "evidence": "cache"},
+  {"seedling": 5361, "watered": 5367, "sapling": 5373, "evidence": "cache"},
+  {"seedling": 5362, "watered": 5368, "sapling": 5374, "evidence": "cache"},
+  {"seedling": 5363, "watered": 5369, "sapling": 5375, "evidence": "cache"},
+  {"seedling": 32290, "watered": 32292, "sapling": 32294, "evidence": "cache"},
+  {"seedling": 5480, "watered": 5488, "sapling": 5496, "evidence": "cache"},
+  {"seedling": 5481, "watered": 5489, "sapling": 5497, "evidence": "cache"},
+  {"seedling": 5482, "watered": 5490, "sapling": 5498, "evidence": "cache"},
+  {"seedling": 5483, "watered": 5491, "sapling": 5499, "evidence": "cache"},
+  {"seedling": 5484, "watered": 5492, "sapling": 5500, "evidence": "cache"},
+  {"seedling": 5485, "watered": 5493, "sapling": 5501, "evidence": "cache"},
+  {"seedling": 5486, "watered": 5494, "sapling": 5502, "evidence": "cache"},
+  {"seedling": 5487, "watered": 5495, "sapling": 5503, "evidence": "cache"},
+  {"seedling": 48697, "watered": 48703, "sapling": 48709, "evidence": "cache"},
+  {"seedling": 48693, "watered": 48699, "sapling": 48705, "evidence": "cache"},
+  {"seedling": 48695, "watered": 48701, "sapling": 48707, "evidence": "cache"}
+ ]
+}

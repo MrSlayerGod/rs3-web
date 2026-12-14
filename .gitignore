@@ -1,0 +1,8 @@
+# local cache store, derived assets, test credentials, logs
+*.log
+*.stackdump
+.local/
+/upstream/
+dist/
+node_modules/
+*.stackdump

@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "erasableSyntaxOnly": true,
+    "strict": true,
+    "noUnusedLocals": true,
+    "skipLibCheck": true,
+    "lib": ["ES2023", "ESNext.Float16", "ES2024.ArrayBuffer", "DOM", "DOM.Iterable", "WebWorker.ImportScripts"],
+    "types": ["node"],
+    "esModuleInterop": true
+  },
+  "include": ["types", "cache-service/src", "packages/*/src"]
+}

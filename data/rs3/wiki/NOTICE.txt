@@ -1,0 +1,18 @@
+The files in this folder contain facts and texts from the RuneScape Wiki (https://runescape.wiki), by its contributors,
+under the licence Creative Commons Attribution-NonCommercial-ShareAlike 3.0
+(https://creativecommons.org/licenses/by-nc-sa/3.0/). They are changed only in form, and may be shared only under the
+same licence and not commercially. The game and its texts are the property of Jagex Ltd.
+
+npc-life-points.json  life points and combat levels of NPCs, fetched by tools/fetch-wiki-npc-lp.ts
+npc-life-points-alike.json  monsters that are like one of those, by tools/build-npc-alike.ts
+npc-pins.json         where the maps of its pages have NPCs, fetched by tools/fetch-wiki-npc-pins.ts
+spawns-pins.json, spawns-modern-areas.json  those of them that stand in our world, by tools/build-spawns.ts
+                      (spawns-modern-areas.json by way of a list of https://github.com/ValthyronRS3/952)
+shops.json            which NPC keeps which shop, put together once from the pages of both and kept by hand
+production.json, pickpocketing.json, stalls.json  by tools/fetch-wiki-production.ts and tools/fetch-wiki-thieving.ts
+drops.json            what monsters leave behind, fetched by tools/fetch-wiki-drops.ts
+the other files       what the pages say about a skill or a thing, written down by hand
+
+The files with facts of single pages name those pages and their revisions.
+
+The folder is apart from the code so that this licence covers nothing else.

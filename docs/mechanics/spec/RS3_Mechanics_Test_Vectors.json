@@ -1,0 +1,978 @@
+{
+  "schemaVersion": 1,
+  "target": "modern RS3; target client/cache revision not supplied",
+  "purpose": "Independent mathematical test vectors for RS3_Gameplay_Mechanics_Specification.md; not retail captures. Use absolute tolerance 1e-8 for unrounded fractional expectations.",
+  "vectors": [
+    {
+      "id": "xp-1",
+      "mechanic": "standard_xp_threshold",
+      "inputs": {
+        "level": 1
+      },
+      "expected": {
+        "xp": 0
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "xp-2",
+      "mechanic": "standard_xp_threshold",
+      "inputs": {
+        "level": 2
+      },
+      "expected": {
+        "xp": 83
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "xp-10",
+      "mechanic": "standard_xp_threshold",
+      "inputs": {
+        "level": 10
+      },
+      "expected": {
+        "xp": 1154
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "xp-30",
+      "mechanic": "standard_xp_threshold",
+      "inputs": {
+        "level": 30
+      },
+      "expected": {
+        "xp": 13363
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "xp-50",
+      "mechanic": "standard_xp_threshold",
+      "inputs": {
+        "level": 50
+      },
+      "expected": {
+        "xp": 101333
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "xp-99",
+      "mechanic": "standard_xp_threshold",
+      "inputs": {
+        "level": 99
+      },
+      "expected": {
+        "xp": 13034431
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "xp-110",
+      "mechanic": "standard_xp_threshold",
+      "inputs": {
+        "level": 110
+      },
+      "expected": {
+        "xp": 38737661
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "xp-120",
+      "mechanic": "standard_xp_threshold",
+      "inputs": {
+        "level": 120
+      },
+      "expected": {
+        "xp": 104273167
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "interpolate-1-24-128",
+      "mechanic": "skilling_interpolation",
+      "inputs": {
+        "level": 1,
+        "low": 24,
+        "high": 128
+      },
+      "expected": {
+        "raw": 24
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "interpolate-50-24-128",
+      "mechanic": "skilling_interpolation",
+      "inputs": {
+        "level": 50,
+        "low": 24,
+        "high": 128
+      },
+      "expected": {
+        "raw": 76
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "interpolate-50-48-256",
+      "mechanic": "skilling_interpolation",
+      "inputs": {
+        "level": 50,
+        "low": 48,
+        "high": 256
+      },
+      "expected": {
+        "raw": 152
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "interpolate-50-200-256",
+      "mechanic": "skilling_interpolation",
+      "inputs": {
+        "level": 50,
+        "low": 200,
+        "high": 256
+      },
+      "expected": {
+        "raw": 228
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "interpolate-99-48-256",
+      "mechanic": "skilling_interpolation",
+      "inputs": {
+        "level": 99,
+        "low": 48,
+        "high": 256
+      },
+      "expected": {
+        "raw": 256
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "interpolate-110-24-128",
+      "mechanic": "skilling_interpolation",
+      "inputs": {
+        "level": 110,
+        "low": 24,
+        "high": 128
+      },
+      "expected": {
+        "raw": 139
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "interpolate-2--10-0",
+      "mechanic": "skilling_interpolation",
+      "inputs": {
+        "level": 2,
+        "low": -10,
+        "high": 0
+      },
+      "expected": {
+        "raw": -10
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "interpolate-2-0--10",
+      "mechanic": "skilling_interpolation",
+      "inputs": {
+        "level": 2,
+        "low": 0,
+        "high": -10
+      },
+      "expected": {
+        "raw": -1
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "chance-zero",
+      "mechanic": "high_resolution_chance_profile",
+      "inputs": {
+        "raw": 0,
+        "lateMultiplier": 1
+      },
+      "expected": {
+        "thresholdClamped": 0,
+        "denominator": 2550001,
+        "probability": 0.0
+      },
+      "status": "profile_oracle_not_retail_verified"
+    },
+    {
+      "id": "chance-negative",
+      "mechanic": "high_resolution_chance_profile",
+      "inputs": {
+        "raw": -1,
+        "lateMultiplier": 1
+      },
+      "expected": {
+        "thresholdClamped": 0,
+        "denominator": 2550001,
+        "probability": 0.0
+      },
+      "status": "profile_oracle_not_retail_verified"
+    },
+    {
+      "id": "chance-anchor-50",
+      "mechanic": "high_resolution_chance_profile",
+      "inputs": {
+        "raw": 76,
+        "lateMultiplier": 1
+      },
+      "expected": {
+        "thresholdClamped": 760000,
+        "denominator": 2550001,
+        "probability": 0.29803909880819657
+      },
+      "status": "profile_oracle_not_retail_verified"
+    },
+    {
+      "id": "chance-shrimp-50",
+      "mechanic": "high_resolution_chance_profile",
+      "inputs": {
+        "raw": 152,
+        "lateMultiplier": 1
+      },
+      "expected": {
+        "thresholdClamped": 1520000,
+        "denominator": 2550001,
+        "probability": 0.5960781976163931
+      },
+      "status": "profile_oracle_not_retail_verified"
+    },
+    {
+      "id": "chance-certain",
+      "mechanic": "high_resolution_chance_profile",
+      "inputs": {
+        "raw": 256,
+        "lateMultiplier": 1
+      },
+      "expected": {
+        "thresholdClamped": 2550001,
+        "denominator": 2550001,
+        "probability": 1.0
+      },
+      "status": "profile_oracle_not_retail_verified"
+    },
+    {
+      "id": "fish-cascade-coarse",
+      "mechanic": "cascading_rewards",
+      "inputs": {
+        "profile": "coarse",
+        "fishingLevel": 50,
+        "conditionalRaw": [
+          76,
+          152
+        ]
+      },
+      "expected": {
+        "anchovy": 0.296875,
+        "shrimp": 0.41748046875,
+        "nothing": 0.28564453125
+      },
+      "status": "profile_oracle_not_retail_verified"
+    },
+    {
+      "id": "fish-cascade-high_resolution",
+      "mechanic": "cascading_rewards",
+      "inputs": {
+        "profile": "high_resolution",
+        "fishingLevel": 50,
+        "conditionalRaw": [
+          76,
+          152
+        ]
+      },
+      "expected": {
+        "anchovy": 0.29803909880819657,
+        "shrimp": 0.41842358877958924,
+        "nothing": 0.2835373124122142
+      },
+      "status": "profile_oracle_not_retail_verified"
+    },
+    {
+      "id": "mining-bronze-min",
+      "mechanic": "mining_swing_before_cap",
+      "inputs": {
+        "mining": 30,
+        "strength": 30,
+        "penetration": 0,
+        "roll": 3,
+        "hardness": 30,
+        "staminaMultiplier": 1,
+        "criticalBonus": 0
+      },
+      "expected": {
+        "damage": 6
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "mining-bronze-max",
+      "mechanic": "mining_swing_before_cap",
+      "inputs": {
+        "mining": 30,
+        "strength": 30,
+        "penetration": 0,
+        "roll": 7,
+        "hardness": 30,
+        "staminaMultiplier": 1,
+        "criticalBonus": 0
+      },
+      "expected": {
+        "damage": 10
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "mining-mithril-min",
+      "mechanic": "mining_swing_before_cap",
+      "inputs": {
+        "mining": 30,
+        "strength": 30,
+        "penetration": 30,
+        "roll": 15,
+        "hardness": 30,
+        "staminaMultiplier": 1,
+        "criticalBonus": 0
+      },
+      "expected": {
+        "damage": 48
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "mining-mithril-max",
+      "mechanic": "mining_swing_before_cap",
+      "inputs": {
+        "mining": 30,
+        "strength": 30,
+        "penetration": 30,
+        "roll": 45,
+        "hardness": 30,
+        "staminaMultiplier": 1,
+        "criticalBonus": 0
+      },
+      "expected": {
+        "damage": 78
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "mining-full",
+      "mechanic": "mining_swing_before_cap",
+      "inputs": {
+        "mining": 30,
+        "strength": 30,
+        "penetration": 30,
+        "roll": 27,
+        "hardness": 30,
+        "staminaMultiplier": 1,
+        "criticalBonus": 0
+      },
+      "expected": {
+        "damage": 60
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "mining-partial",
+      "mechanic": "mining_swing_before_cap",
+      "inputs": {
+        "mining": 30,
+        "strength": 30,
+        "penetration": 30,
+        "roll": 27,
+        "hardness": 30,
+        "staminaMultiplier": 0.9,
+        "criticalBonus": 0
+      },
+      "expected": {
+        "damage": 54
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "mining-empty",
+      "mechanic": "mining_swing_before_cap",
+      "inputs": {
+        "mining": 30,
+        "strength": 30,
+        "penetration": 30,
+        "roll": 27,
+        "hardness": 30,
+        "staminaMultiplier": 0.2,
+        "criticalBonus": 0
+      },
+      "expected": {
+        "damage": 12
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "mining-crit",
+      "mechanic": "mining_swing_before_cap",
+      "inputs": {
+        "mining": 30,
+        "strength": 30,
+        "penetration": 30,
+        "roll": 27,
+        "hardness": 30,
+        "staminaMultiplier": 1,
+        "criticalBonus": 35
+      },
+      "expected": {
+        "damage": 95
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "mining-over-tier",
+      "mechanic": "mining_swing_before_cap",
+      "inputs": {
+        "mining": 30,
+        "strength": 30,
+        "penetration": 50,
+        "roll": 27,
+        "hardness": 30,
+        "staminaMultiplier": 1,
+        "criticalBonus": 0
+      },
+      "expected": {
+        "damage": 60
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "mining-stamina",
+      "mechanic": "mining_stamina",
+      "inputs": {
+        "mining": 30,
+        "agility": 1
+      },
+      "expected": {
+        "max": 51,
+        "swingsToEmpty": 6
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "mining-overflow",
+      "mechanic": "mining_progress",
+      "inputs": {
+        "priorProgress": 220,
+        "damage": 60,
+        "durability": 240
+      },
+      "expected": {
+        "ores": 1,
+        "remainingProgress": 40
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "mining-cap",
+      "mechanic": "mining_progress",
+      "inputs": {
+        "priorProgress": 0,
+        "damage": 78,
+        "durability": 40
+      },
+      "expected": {
+        "ores": 1,
+        "remainingProgress": 0
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "mining-xp",
+      "mechanic": "mining_xp",
+      "inputs": {
+        "damageForXP": 60,
+        "xpMultiplier": 0.72
+      },
+      "expected": {
+        "unroundedXP": 17.28
+      },
+      "status": "derived_formula_oracle",
+      "notes": "Does not establish the game’s capped damage or XP rounding rule."
+    },
+    {
+      "id": "woodcutting-endpoints",
+      "mechanic": "woodcutting_endpoints",
+      "inputs": {
+        "baseChop": 6,
+        "hatchetPower": 700,
+        "ratio": 3.125
+      },
+      "expected": {
+        "low": 24,
+        "high": 75,
+        "coarseRawAt75": 62
+      },
+      "status": "profile_oracle_not_retail_verified"
+    },
+    {
+      "id": "heat-1-1-0",
+      "mechanic": "smithing_heat",
+      "inputs": {
+        "smithing": 1,
+        "firemaking": 1,
+        "materialBonus": 0
+      },
+      "expected": {
+        "baseMaxHeat": 306,
+        "maxHeat": 306,
+        "baseHeatPerTick": 51
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "heat-110-110-0",
+      "mechanic": "smithing_heat",
+      "inputs": {
+        "smithing": 110,
+        "firemaking": 110,
+        "materialBonus": 0
+      },
+      "expected": {
+        "baseMaxHeat": 960,
+        "maxHeat": 960,
+        "baseHeatPerTick": 160
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "heat-50-50-100",
+      "mechanic": "smithing_heat",
+      "inputs": {
+        "smithing": 50,
+        "firemaking": 50,
+        "materialBonus": 100
+      },
+      "expected": {
+        "baseMaxHeat": 600,
+        "maxHeat": 700,
+        "baseHeatPerTick": 100
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "heat-30-31-50",
+      "mechanic": "smithing_heat",
+      "inputs": {
+        "smithing": 30,
+        "firemaking": 31,
+        "materialBonus": 50
+      },
+      "expected": {
+        "baseMaxHeat": 483,
+        "maxHeat": 533,
+        "baseHeatPerTick": 80
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "progress-90",
+      "mechanic": "smithing_strike_unmodified",
+      "inputs": {
+        "heatPercentUnbonused": 90,
+        "baseProgress": 10
+      },
+      "expected": {
+        "progress": 20,
+        "heatUnitsConsumed": 10
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "progress-50",
+      "mechanic": "smithing_strike_unmodified",
+      "inputs": {
+        "heatPercentUnbonused": 50,
+        "baseProgress": 10
+      },
+      "expected": {
+        "progress": 16.0,
+        "heatUnitsConsumed": 10
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "progress-10",
+      "mechanic": "smithing_strike_unmodified",
+      "inputs": {
+        "heatPercentUnbonused": 10,
+        "baseProgress": 10
+      },
+      "expected": {
+        "progress": 13.0,
+        "heatUnitsConsumed": 10
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "progress-0",
+      "mechanic": "smithing_strike_unmodified",
+      "inputs": {
+        "heatPercentUnbonused": 0,
+        "baseProgress": 10
+      },
+      "expected": {
+        "progress": 10,
+        "heatUnitsConsumed": 10
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "smithing-heat-bonus-band",
+      "mechanic": "smithing_strike_unmodified",
+      "inputs": {
+        "currentHeat": 410,
+        "baseMaxHeat": 600,
+        "maxHeatWithBonus": 700,
+        "baseProgress": 10
+      },
+      "expected": {
+        "progress": 20
+      },
+      "status": "derived_formula_oracle",
+      "notes": "410/600 is above 66%, whereas 410/700 is below 66%; tests classification against the unbonused cap."
+    },
+    {
+      "id": "smithing-bronze-xp",
+      "mechanic": "smithing_xp_baseline",
+      "inputs": {
+        "barCount": 1,
+        "xpPerBar": 15,
+        "requiredProgress": 100,
+        "newProgress": 20
+      },
+      "expected": {
+        "cumulativeXP": 3
+      },
+      "status": "derived_unverified_distribution"
+    },
+    {
+      "id": "smithing-mithril-xp",
+      "mechanic": "smithing_xp_baseline",
+      "inputs": {
+        "barCount": 1,
+        "xpPerBar": 120,
+        "requiredProgress": 400,
+        "newProgress": 20
+      },
+      "expected": {
+        "cumulativeXP": 6
+      },
+      "status": "derived_unverified_distribution"
+    },
+    {
+      "id": "ability-damage-1-1-0",
+      "mechanic": "ability_damage",
+      "inputs": {
+        "damageSkillLevel": 1,
+        "effectiveTierAllHands": 1,
+        "styleBonus": 0
+      },
+      "expected": {
+        "mainHand": 12,
+        "offHand": 6,
+        "dualWield": 18,
+        "twoHand": 18
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "ability-damage-50-50-0",
+      "mechanic": "ability_damage",
+      "inputs": {
+        "damageSkillLevel": 50,
+        "effectiveTierAllHands": 50,
+        "styleBonus": 0
+      },
+      "expected": {
+        "mainHand": 625,
+        "offHand": 312,
+        "dualWield": 937,
+        "twoHand": 937
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "ability-damage-99-92-0",
+      "mechanic": "ability_damage",
+      "inputs": {
+        "damageSkillLevel": 99,
+        "effectiveTierAllHands": 92,
+        "styleBonus": 0
+      },
+      "expected": {
+        "mainHand": 1147,
+        "offHand": 573,
+        "dualWield": 1720,
+        "twoHand": 1720
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "ability-damage-120-92-50",
+      "mechanic": "ability_damage",
+      "inputs": {
+        "damageSkillLevel": 120,
+        "effectiveTierAllHands": 92,
+        "styleBonus": 50
+      },
+      "expected": {
+        "mainHand": 1243,
+        "offHand": 621,
+        "dualWield": 1864,
+        "twoHand": 1864
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "accuracy-1-1",
+      "mechanic": "accuracy",
+      "inputs": {
+        "effectiveAttackLevel": 1,
+        "weaponAccuracyTier": 1
+      },
+      "expected": {
+        "skillAccuracy": 44,
+        "weaponAccuracy": 110,
+        "total": 154
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "accuracy-50-50",
+      "mechanic": "accuracy",
+      "inputs": {
+        "effectiveAttackLevel": 50,
+        "weaponAccuracyTier": 50
+      },
+      "expected": {
+        "skillAccuracy": 340,
+        "weaponAccuracy": 850,
+        "total": 1190
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "accuracy-99-92",
+      "mechanic": "accuracy",
+      "inputs": {
+        "effectiveAttackLevel": 99,
+        "weaponAccuracyTier": 92
+      },
+      "expected": {
+        "skillAccuracy": 1212,
+        "weaponAccuracy": 2577,
+        "total": 3789
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "accuracy-120-92",
+      "mechanic": "accuracy",
+      "inputs": {
+        "effectiveAttackLevel": 120,
+        "weaponAccuracyTier": 92
+      },
+      "expected": {
+        "skillAccuracy": 1902,
+        "weaponAccuracy": 2577,
+        "total": 4479
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "potential-800",
+      "mechanic": "damage_potential",
+      "inputs": {
+        "affinity": 60,
+        "accuracy": 800,
+        "armour": 1000,
+        "additivePercent": 0,
+        "rawHit": 1000
+      },
+      "expected": {
+        "hitChancePercent": 48,
+        "normalHitBeforeOtherEffects": 480.0
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "potential-2000",
+      "mechanic": "damage_potential",
+      "inputs": {
+        "affinity": 60,
+        "accuracy": 2000,
+        "armour": 1000,
+        "additivePercent": 0,
+        "rawHit": 1000
+      },
+      "expected": {
+        "hitChancePercent": 100,
+        "normalHitBeforeOtherEffects": 1000.0
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "potential-1",
+      "mechanic": "damage_potential",
+      "inputs": {
+        "affinity": 60,
+        "accuracy": 1,
+        "armour": 1000,
+        "additivePercent": 0,
+        "rawHit": 1000
+      },
+      "expected": {
+        "hitChancePercent": 0.06,
+        "normalHitBeforeOtherEffects": 0
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "crit-90",
+      "mechanic": "combat_critical_bonus",
+      "inputs": {
+        "level": 90,
+        "normalHit": 2000,
+        "critical": true
+      },
+      "expected": {
+        "critBonusFraction": 0.5,
+        "hit": 3000
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "combat-level-99",
+      "mechanic": "combat_level",
+      "inputs": {
+        "attack": 99,
+        "strength": 99,
+        "magic": 99,
+        "ranged": 99,
+        "necromancy": 99,
+        "defence": 99,
+        "constitution": 99,
+        "prayer": 99,
+        "summoning": 99
+      },
+      "expected": {
+        "combatLevel": 138
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "combat-level-120",
+      "mechanic": "combat_level",
+      "inputs": {
+        "attack": 120,
+        "strength": 120,
+        "magic": 120,
+        "ranged": 120,
+        "necromancy": 120,
+        "defence": 99,
+        "constitution": 99,
+        "prayer": 99,
+        "summoning": 99
+      },
+      "expected": {
+        "combatLevel": 152
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "lp-99",
+      "mechanic": "base_life_points",
+      "inputs": {
+        "constitution": 99
+      },
+      "expected": {
+        "baseMaxLP": 9900,
+        "naturalRegenPer10Ticks": 9
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "prayer-drain",
+      "mechanic": "prayer_drain_single",
+      "inputs": {
+        "baseIntervalSeconds": 0.4,
+        "prayerBonus": 20
+      },
+      "expected": {
+        "modifiedIntervalSeconds": 0.5,
+        "pointsPerSecond": 2
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "prayer-cap",
+      "mechanic": "prayer_drain_single",
+      "inputs": {
+        "baseIntervalSeconds": 0.4,
+        "prayerBonus": 100
+      },
+      "expected": {
+        "modifiedIntervalSeconds": 6,
+        "pointsPerSecond": 0.16666666666666666
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "rune-air-10",
+      "mechanic": "rune_multiplicity_threshold",
+      "inputs": {
+        "n": 1,
+        "k": 10
+      },
+      "expected": {
+        "requiredLevel": 99
+      },
+      "status": "derived_formula_oracle"
+    },
+    {
+      "id": "combat-xp-1000",
+      "mechanic": "combat_xp_rate_baseline",
+      "inputs": {
+        "enemyMaxLP": 1000,
+        "eligibleDamageDealt": 1000
+      },
+      "expected": {
+        "combatPool": 50,
+        "constitutionPool": 16.5
+      },
+      "status": "documented_rate_not_allocation_verified"
+    },
+    {
+      "id": "combat-xp-500",
+      "mechanic": "combat_xp_rate_baseline",
+      "inputs": {
+        "enemyMaxLP": 1000,
+        "eligibleDamageDealt": 500
+      },
+      "expected": {
+        "combatPool": 25,
+        "constitutionPool": 8.25
+      },
+      "status": "documented_rate_not_allocation_verified"
+    }
+  ]
+}

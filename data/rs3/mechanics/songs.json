@@ -1,0 +1,33 @@
+{
+ "about": "Which songs belong to which place, by their number in the game's list of music (config enum 1345). The cache has no such table, so here is only what was recorded: everywhere else the song that plays goes on. `squares` are map squares (tile / 64), `area` a place within them that has its one song to itself; the order is the one in which they are unlocked. `also` are songs that play there for who has them already, and that the place does not unlock.",
+ "evidence": {
+  "walk": { "revision": 952, "source": "recording R12 T0-T281: a walk from Lumbridge to Fort Forinthry", "confidence": "CAPTURE_VERIFIED", "note": "what was unlocked and played there; a square may have more songs, which the player knew already" },
+  "lumbridge": { "revision": 952, "source": "recordings R03 T1030, R04 T0, R05 T104, R06 T104, R07 T104, R09 T732, R12 T9, R13 T134, T306, T686", "confidence": "CAPTURE_VERIFIED", "note": "six songs in twelve times; whether there are more is not known. 1185 and 40 were not unlocked by coming here (R03 T1030), but played once the player had them" },
+  "kept": { "revision": 952, "source": "recordings R12 T52 and R08 T67: these two songs went on when the player came there", "confidence": "DERIVED", "note": "the others of the place are not known" },
+  "farms": { "revision": 952, "source": "recordings R08 T100 (40 is unlocked) and R12 T88 (17 goes on)", "confidence": "CAPTURE_VERIFIED" },
+  "draynor": { "revision": 952, "source": "recording R13 T802: the three are unlocked in this order, and the last one plays", "confidence": "CAPTURE_VERIFIED" },
+  "um": { "revision": 952, "source": "recording R13 T1375 (unlocked, and not a song that the place has to itself), T1848 and T2362", "confidence": "CAPTURE_VERIFIED", "note": "a minute of silence came after it in the real city, as where there are several songs: the others are not known, so here it begins again. The squares are those of the copy of the city in the quest" },
+  "island": { "revision": 952, "source": "recording R03 T0-T965", "confidence": "CAPTURE_VERIFIED" },
+  "catacombs": { "revision": 952, "source": "recording R09 T112-T168", "confidence": "CAPTURE_VERIFIED" },
+  "office": { "revision": 952, "source": "recording R08 T161-T230", "confidence": "CAPTURE_VERIFIED" },
+  "fort": { "revision": 952, "source": "recordings R12 T280 and R11 T54: 3531 is outside, 3532 inside", "confidence": "CAPTURE_VERIFIED", "note": "only the southern edge was crossed; the others are the walls. In R11 only the varbits changed: the song before went on until T375. UNRESOLVED why" },
+  "grove": { "revision": 952, "source": "recording R11 T331: varbit 205 names the song on the tick of the side gate", "confidence": "CAPTURE_VERIFIED", "note": "how far the place goes is not known: here it is a box around its cabin, trees and pier. Its song was not sent at the gate: the one before went on to its end at T375. UNRESOLVED why" }
+ },
+ "records": [
+  { "name": "Lumbridge", "squares": [[50, 50]], "songs": [17, 35, 60, 58], "also": [1185, 40], "evidence": "lumbridge" },
+  { "name": "Lumbridge's graveyard and the swamp east of it", "squares": [[50, 49]], "songs": [161], "evidence": "walk" },
+  { "name": "north of Lumbridge", "squares": [[50, 51]], "songs": [17, 58], "evidence": "kept" },
+  { "name": "south of Varrock", "squares": [[50, 52]], "songs": [17, 40], "evidence": "farms" },
+  { "name": "Varrock", "squares": [[50, 53]], "songs": [1180], "evidence": "walk" },
+  { "name": "Varrock's east", "squares": [[51, 53]], "songs": [1185, 82], "evidence": "walk" },
+  { "name": "north-east of Varrock", "squares": [[51, 54]], "songs": [1171, 1170], "evidence": "walk" },
+  { "name": "around Fort Forinthry", "squares": [[51, 55]], "songs": [29], "evidence": "walk" },
+  { "name": "Fort Forinthry", "area": { "from": { "x": 3272, "y": 3532 }, "to": { "x": 3334, "y": 3576 } }, "songs": [1569], "evidence": "fort" },
+  { "name": "the fort's grove", "area": { "from": { "x": 3335, "y": 3532 }, "to": { "x": 3375, "y": 3583 } }, "songs": [1577], "evidence": "grove" },
+  { "name": "Draynor", "squares": [[48, 51]], "songs": [117, 1119, 1118], "evidence": "draynor" },
+  { "name": "the City of Um", "squares": [[14, 26], [14, 27], [14, 28], [14, 29], [15, 26], [15, 27], [15, 28], [15, 29], [16, 26], [16, 27], [16, 28], [16, 29], [17, 26], [17, 27], [17, 28], [17, 29]], "songs": [1573], "evidence": "um" },
+  { "name": "the tutorial island", "squares": [[57, 67], [58, 66], [59, 65], [59, 66], [60, 66]], "songs": [89], "evidence": "island" },
+  { "name": "Lumbridge's catacombs", "squares": [[60, 86]], "songs": [743], "evidence": "catacombs" },
+  { "name": "Death's office", "area": { "from": { "x": 384, "y": 640 }, "to": { "x": 447, "y": 703 } }, "songs": [1229], "evidence": "office" }
+ ]
+}

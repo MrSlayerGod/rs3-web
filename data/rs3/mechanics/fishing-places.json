@@ -1,0 +1,16 @@
+{
+  "about": "The tiles a kind of fishing spot has been seen on: it moves from one to another. A spot that is not here stays where it is.",
+  "evidence": {
+    "seen": {
+      "revision": 952,
+      "source": "two recordings of the live game at Lumbridge, 8 and 12 December 2026: moves at T7, T38 and T40, and at T1075 and T1142",
+      "confidence": "CAPTURE_VERIFIED",
+      "note": "There may be more tiles. The spots in the swamp were not seen moving."
+    }
+  },
+  "records": [
+    {"npc":33050,"tiles":[[3259,3203],[3259,3204],[3259,3205],[3259,3206],[3259,3207]],"evidence":"seen"},
+    {"npc":33051,"tiles":[[3239,3241],[3239,3242],[3238,3252],[3238,3254]],"evidence":"seen"},
+    {"npc":33052,"tiles":[[3239,3244],[3238,3254],[3238,3255]],"evidence":"seen"}
+  ]
+}

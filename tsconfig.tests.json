@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "lib": ["ES2024", "ESNext.Float16", "DOM", "DOM.Iterable", "WebWorker.ImportScripts"] },
+  "include": ["types", "cache-service/test", "packages/*/test", "tools"]
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rs3-web</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #000; }
+  /* while a place is loading the last picture is of another one: black instead, and the new one comes up out of it */
+  #world, #overheads { transition: opacity .3s; }
+  .travelling #world, .travelling #overheads { opacity: 0; transition: none; }
+  #world { display: block; width: 100%; height: 100%; }
+  /* over the interface, whatever is open in it */
+  #status { position: fixed; z-index: 2; top: 50%; left: 50%; transform: translate(-50%, -50%); padding: 12px 20px; border-radius: 4px; background: rgb(0 0 0 / .8); text-align: center; white-space: pre-line; color: #fff; font: 16px sans-serif; pointer-events: none; }
+  #status:empty, #status[hidden] { display: none; }
+</style>
+</head>
+<body>
+<canvas id="world"></canvas>
+<div id="status" role="status"></div>
+<script type="module" src="/client.js"></script>
+</body>
+</html>

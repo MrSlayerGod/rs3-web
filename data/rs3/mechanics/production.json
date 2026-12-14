@@ -1,0 +1,26 @@
+{
+ "about": "How long making a thing takes where the wiki does not say, from what is `like` it.",
+ "evidence": {
+  "family": {
+   "revision": 952,
+   "source": "the same work on the rest of the family, e.g. RuneScape Wiki \"Studded body\" revision 37339918; each with its page in data/rs3/wiki/production.json",
+   "confidence": "DERIVED",
+   "note": "the wiki's page of the item itself leaves its ticks open"
+  }
+ },
+ "records": [
+  {"item": 25877, "name": "Studded leather gloves", "ticks": 4, "like": "Studded body, studded leather coif", "evidence": "family"},
+  {"item": 25823, "name": "Studded leather boots", "ticks": 4, "like": "Studded body, studded leather coif", "evidence": "family"},
+  {"item": 1097, "name": "Studded chaps", "ticks": 4, "like": "Studded body, studded leather coif", "evidence": "family"},
+  {"item": 25810, "name": "Studded leather shield", "ticks": 4, "like": "Studded body, studded leather coif", "evidence": "family"},
+  {"item": 10077, "name": "Spiky vambraces", "ticks": 4, "like": "Blue and black spiky vambraces", "evidence": "family"},
+  {"item": 10079, "name": "Green spiky vambraces", "ticks": 4, "like": "Blue and black spiky vambraces", "evidence": "family"},
+  {"item": 10083, "name": "Red spiky vambraces", "ticks": 4, "like": "Blue and black spiky vambraces", "evidence": "family"},
+  {"item": 25553, "name": "Royal spiky vambraces", "ticks": 4, "like": "Blue and black spiky vambraces", "evidence": "family"},
+  {"item": 25480, "name": "Pearl bolt tips", "ticks": 4, "like": "Pearl bolt tips of one pearl", "evidence": "family"},
+  {"item": 50845, "name": "Summoning renewal (3)", "ticks": 2, "like": "Prayer renewal and every other potion of three doses", "evidence": "family"},
+  {"item": 1519, "name": "Willow logs", "ticks": 4, "like": "oak, maple and magic logs of energy", "evidence": "family"},
+  {"item": 359, "name": "Raw tuna", "ticks": 4, "like": "raw trout, shark and sea turtle of energy", "evidence": "family"},
+  {"items": [12425,12445,19621,12428,12459,12533,12838,12460,12432,12839,12430,12446,12440,12834,60474,12447,12433,12429,12443,25590,25591,25592,12461,12431,12422,12448,12458,25595,25596,25597,25598,25599,25600,12462,12829,12426,12444,12441,12454,12453,12463,12424,12836,12840,12835,12455,12468,12427,12436,12467,12464,12452,12439,12438,12423,12830,12451,14622,34834,12826,12449,12450,12841,12465,12831,12457,12824,25593,25594,12442,52827,31332,34146,33965,33966,31401,31380,31381,31382,12456,12837,12832,12466,12434,12833,12437,12827,12828,12435,12825,36063], "name": "Summoning scrolls", "ticks": 1, "at": "Obelisk", "like": "seven of the eight scrolls whose page has ticks, and every pouch", "evidence": "family"}
+ ]
+}

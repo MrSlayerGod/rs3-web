@@ -1,0 +1,2771 @@
+{
+  "about": "Farming harvest data. States, planting requirements and XP are read from the pinned cache at runtime. Unsupported rows carry an explicit refusal. No source disease rules imported.",
+  "licence": "CC BY-NC-SA 3.0",
+  "evidence": {
+    "cache": {
+      "revision": 952,
+      "source": "Pinned cache 20261212: loc morphs, farming_* varbits, planting enums 17468–17480, item params 90/101/771, growth enums 84/87–89/91/93–97/99/100. Family leads: ValthyronRS3/952 farming-patches-950.tsv; independently checked against cache.",
+      "confidence": "DOCUMENTED"
+    },
+    "farming": {
+      "revision": 952,
+      "source": "wiki Farming, revision 37325555",
+      "confidence": "DOCUMENTED"
+    },
+    "endpoints": {
+      "revision": 952,
+      "source": "wiki Module:SkillUtils/SeedData, revision 36714233; independently verified leads from ValthyronRS3/952 farming-crops-950.tsv",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5318": {
+      "revision": 952,
+      "source": "wiki Potato seed, revision 37319050; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5319": {
+      "revision": 952,
+      "source": "wiki Onion seed, revision 37240449; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5324": {
+      "revision": 952,
+      "source": "wiki Cabbage seed, revision 37240450; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5322": {
+      "revision": 952,
+      "source": "wiki Tomato seed, revision 37240583; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5320": {
+      "revision": 952,
+      "source": "wiki Sweetcorn seed, revision 37240799; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5323": {
+      "revision": 952,
+      "source": "wiki Strawberry seed, revision 37328675; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5321": {
+      "revision": 952,
+      "source": "wiki Watermelon seed, revision 37240576; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed28262": {
+      "revision": 952,
+      "source": "wiki Snape grass seed, revision 37310263; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed28261": {
+      "revision": 952,
+      "source": "wiki Sunchoke seed, revision 37249288; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed28261Unknown": {
+      "revision": 952,
+      "source": "wiki Sunchoke seed, revision 37249288; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "UNRESOLVED",
+      "note": "Special harvest, frame or produce alternatives need their own verified interaction; No single produce in cache enum 17713"
+    },
+    "seed28260": {
+      "revision": 952,
+      "source": "wiki Fly trap seed, revision 37249290; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed28260Unknown": {
+      "revision": 952,
+      "source": "wiki Fly trap seed, revision 37249290; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "UNRESOLVED",
+      "note": "Special harvest, frame or produce alternatives need their own verified interaction; No single produce in cache enum 17713"
+    },
+    "seed5096": {
+      "revision": 952,
+      "source": "wiki Marigold seed, revision 37240585; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5097": {
+      "revision": 952,
+      "source": "wiki Rosemary seed, revision 37240800; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5098": {
+      "revision": 952,
+      "source": "wiki Nasturtium seed, revision 37240586; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5099": {
+      "revision": 952,
+      "source": "wiki Woad seed, revision 37240801; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5100": {
+      "revision": 952,
+      "source": "wiki Limpwurt seed, revision 37240634; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed14589": {
+      "revision": 952,
+      "source": "wiki White lily seed, revision 37243706; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed28265": {
+      "revision": 952,
+      "source": "wiki Butterfly flower seed, revision 37249289; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed28265Unknown": {
+      "revision": 952,
+      "source": "wiki Butterfly flower seed, revision 37249289; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "UNRESOLVED",
+      "note": "Special harvest, frame or produce alternatives need their own verified interaction"
+    },
+    "seed58976": {
+      "revision": 952,
+      "source": "wiki Starbloom flower seed, revision 37264250; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5291": {
+      "revision": 952,
+      "source": "wiki Guam seed, revision 37240682; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5292": {
+      "revision": 952,
+      "source": "wiki Marrentill seed, revision 37240779; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5293": {
+      "revision": 952,
+      "source": "wiki Tarromin seed, revision 37240803; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5294": {
+      "revision": 952,
+      "source": "wiki Harralander seed, revision 37240804; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed6311": {
+      "revision": 952,
+      "source": "wiki Gout tuber, revision 37225363; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed6311Unknown": {
+      "revision": 952,
+      "source": "wiki Gout tuber, revision 37225363; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "UNRESOLVED",
+      "note": "No verified planting recipe/state; No single produce in cache enum 17713"
+    },
+    "seed5295": {
+      "revision": 952,
+      "source": "wiki Ranarr seed, revision 37240635; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed12176": {
+      "revision": 952,
+      "source": "wiki Spirit weed seed, revision 37242399; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed12176Unknown": {
+      "revision": 952,
+      "source": "wiki Spirit weed seed, revision 37242399; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "UNRESOLVED",
+      "note": "No verified planting recipe/state"
+    },
+    "seed5296": {
+      "revision": 952,
+      "source": "wiki Toadflax seed, revision 37240805; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5297": {
+      "revision": 952,
+      "source": "wiki Irit seed, revision 37240806; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed14870": {
+      "revision": 952,
+      "source": "wiki Wergali seed, revision 37244201; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5298": {
+      "revision": 952,
+      "source": "wiki Avantoe seed, revision 37240807; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5299": {
+      "revision": 952,
+      "source": "wiki Kwuarm seed, revision 37240808; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed37952": {
+      "revision": 952,
+      "source": "wiki Bloodweed seed, revision 37255600; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5300": {
+      "revision": 952,
+      "source": "wiki Snapdragon seed, revision 37240778; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5301": {
+      "revision": 952,
+      "source": "wiki Cadantine seed, revision 37240809; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5302": {
+      "revision": 952,
+      "source": "wiki Lantadyme seed, revision 37240810; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed48201": {
+      "revision": 952,
+      "source": "wiki Arbuck seed, revision 37259662; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5303": {
+      "revision": 952,
+      "source": "wiki Dwarf weed seed, revision 37240811; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5304": {
+      "revision": 952,
+      "source": "wiki Torstol seed, revision 37240812; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed21621": {
+      "revision": 952,
+      "source": "wiki Fellstalk seed, revision 37247493; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5305": {
+      "revision": 952,
+      "source": "wiki Barley seed, revision 37240818; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5307": {
+      "revision": 952,
+      "source": "wiki Hammerstone seed, revision 37240819; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5308": {
+      "revision": 952,
+      "source": "wiki Asgarnian seed, revision 37240820; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed60670": {
+      "revision": 952,
+      "source": "wiki Wendlewick seed, revision 37264903; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed60670Unknown": {
+      "revision": 952,
+      "source": "wiki Wendlewick seed, revision 37264903; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "UNRESOLVED",
+      "note": "No verified number of harvest actions"
+    },
+    "seed5306": {
+      "revision": 952,
+      "source": "wiki Jute seed, revision 37240822; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5309": {
+      "revision": 952,
+      "source": "wiki Yanillian seed, revision 37240821; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5310": {
+      "revision": 952,
+      "source": "wiki Krandorian seed, revision 37241847; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5311": {
+      "revision": 952,
+      "source": "wiki Wildblood seed, revision 37240604; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed58882": {
+      "revision": 952,
+      "source": "wiki Grapevine seed, revision 37264234; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed58882Unknown": {
+      "revision": 952,
+      "source": "wiki Grapevine seed, revision 37264234; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "UNRESOLVED",
+      "note": "Special harvest, frame or produce alternatives need their own verified interaction"
+    },
+    "seed28263": {
+      "revision": 952,
+      "source": "wiki Reed seed, revision 37249286; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed28263Unknown": {
+      "revision": 952,
+      "source": "wiki Reed seed, revision 37249286; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "UNRESOLVED",
+      "note": "Special harvest, frame or produce alternatives need their own verified interaction"
+    },
+    "seed28264": {
+      "revision": 952,
+      "source": "wiki Godly grapevine seed, revision 37249281; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed28264Unknown": {
+      "revision": 952,
+      "source": "wiki Godly grapevine seed, revision 37249281; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "UNRESOLVED",
+      "note": "Special harvest, frame or produce alternatives need their own verified interaction"
+    },
+    "seed5101": {
+      "revision": 952,
+      "source": "wiki Redberry seed, revision 37240828; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5102": {
+      "revision": 952,
+      "source": "wiki Cadavaberry seed, revision 37240827; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5103": {
+      "revision": 952,
+      "source": "wiki Dwellberry seed, revision 37240826; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5104": {
+      "revision": 952,
+      "source": "wiki Jangerberry seed, revision 37240632; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5105": {
+      "revision": 952,
+      "source": "wiki Whiteberry seed, revision 37240816; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5106": {
+      "revision": 952,
+      "source": "wiki Poison ivy seed, revision 37240741; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed28266": {
+      "revision": 952,
+      "source": "wiki Barberry seed, revision 37249283; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed28266Unknown": {
+      "revision": 952,
+      "source": "wiki Barberry seed, revision 37249283; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "UNRESOLVED",
+      "note": "Special harvest, frame or produce alternatives need their own verified interaction; No single produce in cache enum 17713"
+    },
+    "seed5312": {
+      "revision": 952,
+      "source": "wiki Acorn, revision 37240430; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5313": {
+      "revision": 952,
+      "source": "wiki Willow seed, revision 37240832; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5314": {
+      "revision": 952,
+      "source": "wiki Maple seed, revision 37240831; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5315": {
+      "revision": 952,
+      "source": "wiki Yew seed, revision 37336466; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5316": {
+      "revision": 952,
+      "source": "wiki Magic seed, revision 37240830; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5283": {
+      "revision": 952,
+      "source": "wiki Apple tree seed, revision 37240833; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5284": {
+      "revision": 952,
+      "source": "wiki Banana tree seed, revision 37240834; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5285": {
+      "revision": 952,
+      "source": "wiki Orange tree seed, revision 37240835; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5286": {
+      "revision": 952,
+      "source": "wiki Curry tree seed, revision 37240836; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5287": {
+      "revision": 952,
+      "source": "wiki Pineapple seed, revision 37240837; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5288": {
+      "revision": 952,
+      "source": "wiki Papaya tree seed, revision 37240838; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5289": {
+      "revision": 952,
+      "source": "wiki Palm tree seed, revision 37240839; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5280": {
+      "revision": 952,
+      "source": "wiki Cactus seed, revision 37240570; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed28259": {
+      "revision": 952,
+      "source": "wiki Prickly pear seed, revision 37249285; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed28259Unknown": {
+      "revision": 952,
+      "source": "wiki Prickly pear seed, revision 37249285; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "UNRESOLVED",
+      "note": "Special harvest, frame or produce alternatives need their own verified interaction; No single produce in cache enum 17713"
+    },
+    "seed28258": {
+      "revision": 952,
+      "source": "wiki Potato cactus seed, revision 37249287; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5282": {
+      "revision": 952,
+      "source": "wiki Bittercap mushroom spore, revision 37240690; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed21620": {
+      "revision": 952,
+      "source": "wiki Morchella mushroom spore, revision 37247490; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed48765": {
+      "revision": 952,
+      "source": "wiki Stinkshroom spore, revision 37259829; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed48766": {
+      "revision": 952,
+      "source": "wiki Tombshroom spore, revision 37259830; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5281": {
+      "revision": 952,
+      "source": "wiki Cave nightshade seed, revision 37240567; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5290": {
+      "revision": 952,
+      "source": "wiki Calquat tree seed, revision 37240840; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed48763": {
+      "revision": 952,
+      "source": "wiki Dragonfruit seed, revision 37259827; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed48764": {
+      "revision": 952,
+      "source": "wiki Golden dragonfruit seed, revision 37259828; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed48718": {
+      "revision": 952,
+      "source": "wiki Avocado seed, revision 37259826; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed48716": {
+      "revision": 952,
+      "source": "wiki Mango seed, revision 37259824; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed48717": {
+      "revision": 952,
+      "source": "wiki Lychee seed, revision 37259825; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed48769": {
+      "revision": 952,
+      "source": "wiki Ciku seed, revision 37259833; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed48767": {
+      "revision": 952,
+      "source": "wiki Guarana seed, revision 37259831; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed48768": {
+      "revision": 952,
+      "source": "wiki Carambola seed, revision 37259832; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed5317": {
+      "revision": 952,
+      "source": "wiki Spirit seed, revision 37240841; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed64003": {
+      "revision": 952,
+      "source": "wiki Bogwart spore, revision 37341691; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed64002": {
+      "revision": 952,
+      "source": "wiki Mourning lily seed, revision 37342211; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "DOCUMENTED"
+    },
+    "seed64002Unknown": {
+      "revision": 952,
+      "source": "wiki Mourning lily seed, revision 37342211; lead from ValthyronRS3/952 farming-crops-950.tsv, re-read from current page",
+      "confidence": "UNRESOLVED",
+      "note": "No published yield endpoints"
+    }
+  },
+  "records": [
+    {
+      "seed": 5318,
+      "plant": 5318,
+      "name": "Potato seed",
+      "family": 0,
+      "level": 1,
+      "entry": 64636,
+      "harvestXp": 9,
+      "checkXp": 0,
+      "produce": 1942,
+      "lives": 3,
+      "yield": 3,
+      "low": 101,
+      "high": 180,
+      "payment": {
+        "name": "Compost",
+        "amount": 2
+      },
+      "evidence": {
+        "rest": "seed5318",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5319,
+      "plant": 5319,
+      "name": "Onion seed",
+      "family": 0,
+      "level": 5,
+      "entry": 64637,
+      "harvestXp": 10.5,
+      "checkXp": 0,
+      "produce": 1957,
+      "lives": 3,
+      "yield": 3,
+      "low": 105,
+      "high": 180,
+      "payment": {
+        "name": "Potatoes (10)",
+        "amount": 1
+      },
+      "evidence": {
+        "rest": "seed5319",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5324,
+      "plant": 5324,
+      "name": "Cabbage seed",
+      "family": 0,
+      "level": 7,
+      "entry": 64638,
+      "harvestXp": 11.5,
+      "checkXp": 0,
+      "produce": 1965,
+      "lives": 3,
+      "yield": 3,
+      "low": 107,
+      "high": 180,
+      "payment": {
+        "name": "Onions (10)",
+        "amount": 1
+      },
+      "evidence": {
+        "rest": "seed5324",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5322,
+      "plant": 5322,
+      "name": "Tomato seed",
+      "family": 0,
+      "level": 12,
+      "entry": 64639,
+      "harvestXp": 14,
+      "checkXp": 0,
+      "produce": 1982,
+      "lives": 3,
+      "yield": 3,
+      "low": 112,
+      "high": 180,
+      "payment": {
+        "name": "Cabbages (10)",
+        "amount": 2
+      },
+      "evidence": {
+        "rest": "seed5322",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5320,
+      "plant": 5320,
+      "name": "Sweetcorn seed",
+      "family": 0,
+      "level": 20,
+      "entry": 64640,
+      "harvestXp": 19,
+      "checkXp": 0,
+      "produce": 5986,
+      "lives": 3,
+      "yield": 3,
+      "low": 88,
+      "high": 180,
+      "payment": {
+        "name": "Jute fibre",
+        "amount": 10
+      },
+      "evidence": {
+        "rest": "seed5320",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5323,
+      "plant": 5323,
+      "name": "Strawberry seed",
+      "family": 0,
+      "level": 31,
+      "entry": 64641,
+      "harvestXp": 29,
+      "checkXp": 0,
+      "produce": 5504,
+      "lives": 3,
+      "yield": 3,
+      "low": 103,
+      "high": 180,
+      "payment": {
+        "name": "Apples (5)",
+        "amount": 1
+      },
+      "evidence": {
+        "rest": "seed5323",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5321,
+      "plant": 5321,
+      "name": "Watermelon seed",
+      "family": 0,
+      "level": 47,
+      "entry": 64642,
+      "harvestXp": 54.5,
+      "checkXp": 0,
+      "produce": 5982,
+      "lives": 3,
+      "yield": 3,
+      "low": 126,
+      "high": 180,
+      "payment": {
+        "name": "Curry leaf",
+        "amount": 10
+      },
+      "evidence": {
+        "rest": "seed5321",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 28262,
+      "plant": 28262,
+      "name": "Snape grass seed",
+      "family": 0,
+      "level": 34,
+      "entry": 64645,
+      "harvestXp": 34,
+      "checkXp": 0,
+      "produce": 231,
+      "lives": 3,
+      "yield": 3,
+      "low": 126,
+      "high": 180,
+      "payment": {
+        "name": "Dwellberries",
+        "amount": 15
+      },
+      "evidence": {
+        "rest": "seed28262",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 28261,
+      "plant": 28261,
+      "name": "Sunchoke seed",
+      "family": 0,
+      "level": 87,
+      "entry": 64644,
+      "harvestXp": 95,
+      "checkXp": 0,
+      "picks": 1,
+      "payment": {
+        "name": "Yanillian hops",
+        "amount": 15
+      },
+      "evidence": {
+        "rest": "seed28261",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints",
+        "unresolved": "seed28261Unknown"
+      },
+      "unresolved": "Special harvest, frame or produce alternatives need their own verified interaction; No single produce in cache enum 17713"
+    },
+    {
+      "seed": 28260,
+      "plant": 28260,
+      "name": "Fly trap seed",
+      "family": 0,
+      "level": 93,
+      "entry": 64643,
+      "harvestXp": 50,
+      "checkXp": 0,
+      "picks": 1,
+      "payment": {
+        "name": "Cadava berries",
+        "amount": 15
+      },
+      "evidence": {
+        "rest": "seed28260",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints",
+        "unresolved": "seed28260Unknown"
+      },
+      "unresolved": "Special harvest, frame or produce alternatives need their own verified interaction; No single produce in cache enum 17713"
+    },
+    {
+      "seed": 5096,
+      "plant": 5096,
+      "name": "Marigold seed",
+      "family": 3,
+      "level": 2,
+      "entry": 64607,
+      "harvestXp": 47,
+      "checkXp": 0,
+      "produce": 6010,
+      "picks": 1,
+      "yield": 3,
+      "evidence": {
+        "rest": "seed5096",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5097,
+      "plant": 5097,
+      "name": "Rosemary seed",
+      "family": 3,
+      "level": 11,
+      "entry": 64608,
+      "harvestXp": 66.5,
+      "checkXp": 0,
+      "produce": 6014,
+      "picks": 1,
+      "yield": 3,
+      "evidence": {
+        "rest": "seed5097",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5098,
+      "plant": 5098,
+      "name": "Nasturtium seed",
+      "family": 3,
+      "level": 24,
+      "entry": 64609,
+      "harvestXp": 111,
+      "checkXp": 0,
+      "produce": 6012,
+      "picks": 1,
+      "yield": 3,
+      "evidence": {
+        "rest": "seed5098",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5099,
+      "plant": 5099,
+      "name": "Woad seed",
+      "family": 3,
+      "level": 25,
+      "entry": 64610,
+      "harvestXp": 115.5,
+      "checkXp": 0,
+      "produce": 1793,
+      "picks": 1,
+      "yield": 3,
+      "evidence": {
+        "rest": "seed5099",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5100,
+      "plant": 5100,
+      "name": "Limpwurt seed",
+      "family": 3,
+      "level": 26,
+      "entry": 64611,
+      "harvestXp": 120,
+      "checkXp": 0,
+      "produce": 225,
+      "picks": 1,
+      "yield": 3,
+      "evidence": {
+        "rest": "seed5100",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 14589,
+      "plant": 14589,
+      "name": "White lily seed",
+      "family": 3,
+      "level": 52,
+      "entry": 64612,
+      "harvestXp": 250,
+      "checkXp": 0,
+      "produce": 592,
+      "picks": 1,
+      "evidence": {
+        "rest": "seed14589",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 28265,
+      "plant": 28265,
+      "name": "Butterfly flower seed",
+      "family": 3,
+      "level": 88,
+      "entry": 64613,
+      "harvestXp": 280,
+      "checkXp": 0,
+      "produce": 10020,
+      "picks": 1,
+      "yield": 3,
+      "evidence": {
+        "rest": "seed28265",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints",
+        "unresolved": "seed28265Unknown"
+      },
+      "unresolved": "Special harvest, frame or produce alternatives need their own verified interaction"
+    },
+    {
+      "seed": 58976,
+      "plant": 58976,
+      "name": "Starbloom flower seed",
+      "family": 3,
+      "level": 100,
+      "entry": 64614,
+      "harvestXp": 44,
+      "checkXp": 0,
+      "produce": 58971,
+      "picks": 1,
+      "yield": 3,
+      "evidence": {
+        "rest": "seed58976",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5291,
+      "plant": 5291,
+      "name": "Guam seed",
+      "family": 6,
+      "level": 9,
+      "entry": 64646,
+      "harvestXp": 12.5,
+      "checkXp": 0,
+      "produce": 199,
+      "lives": 3,
+      "yield": 3,
+      "low": 25,
+      "high": 80,
+      "evidence": {
+        "rest": "seed5291",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5292,
+      "plant": 5292,
+      "name": "Marrentill seed",
+      "family": 6,
+      "level": 14,
+      "entry": 64647,
+      "harvestXp": 15,
+      "checkXp": 0,
+      "produce": 201,
+      "lives": 3,
+      "yield": 3,
+      "low": 28,
+      "high": 80,
+      "evidence": {
+        "rest": "seed5292",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5293,
+      "plant": 5293,
+      "name": "Tarromin seed",
+      "family": 6,
+      "level": 19,
+      "entry": 64648,
+      "harvestXp": 18,
+      "checkXp": 0,
+      "produce": 203,
+      "lives": 3,
+      "yield": 3,
+      "low": 31,
+      "high": 80,
+      "evidence": {
+        "rest": "seed5293",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5294,
+      "plant": 5294,
+      "name": "Harralander seed",
+      "family": 6,
+      "level": 26,
+      "entry": 64649,
+      "harvestXp": 24,
+      "checkXp": 0,
+      "produce": 205,
+      "lives": 3,
+      "yield": 3,
+      "low": 36,
+      "high": 80,
+      "evidence": {
+        "rest": "seed5294",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 6311,
+      "plant": 6311,
+      "name": "Gout tuber",
+      "family": 6,
+      "level": 29,
+      "harvestXp": 45,
+      "checkXp": 0,
+      "lives": 3,
+      "yield": 3,
+      "low": 39,
+      "high": 80,
+      "evidence": {
+        "rest": "seed6311",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints",
+        "unresolved": "seed6311Unknown"
+      },
+      "unresolved": "No verified planting recipe/state; No single produce in cache enum 17713"
+    },
+    {
+      "seed": 5295,
+      "plant": 5295,
+      "name": "Ranarr seed",
+      "family": 6,
+      "level": 32,
+      "entry": 64650,
+      "harvestXp": 30.5,
+      "checkXp": 0,
+      "produce": 207,
+      "lives": 3,
+      "yield": 3,
+      "low": 39,
+      "high": 80,
+      "evidence": {
+        "rest": "seed5295",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 12176,
+      "plant": 12176,
+      "name": "Spirit weed seed",
+      "family": 6,
+      "level": 36,
+      "harvestXp": 36,
+      "checkXp": 0,
+      "produce": 12174,
+      "lives": 3,
+      "yield": 3,
+      "low": 43,
+      "high": 80,
+      "evidence": {
+        "rest": "seed12176",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints",
+        "unresolved": "seed12176Unknown"
+      },
+      "unresolved": "No verified planting recipe/state"
+    },
+    {
+      "seed": 5296,
+      "plant": 5296,
+      "name": "Toadflax seed",
+      "family": 6,
+      "level": 38,
+      "entry": 64651,
+      "harvestXp": 38.5,
+      "checkXp": 0,
+      "produce": 3049,
+      "lives": 3,
+      "yield": 3,
+      "low": 43,
+      "high": 80,
+      "evidence": {
+        "rest": "seed5296",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5297,
+      "plant": 5297,
+      "name": "Irit seed",
+      "family": 6,
+      "level": 44,
+      "entry": 64652,
+      "harvestXp": 48.5,
+      "checkXp": 0,
+      "produce": 209,
+      "lives": 3,
+      "yield": 3,
+      "low": 46,
+      "high": 80,
+      "evidence": {
+        "rest": "seed5297",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 14870,
+      "plant": 14870,
+      "name": "Wergali seed",
+      "family": 6,
+      "level": 46,
+      "entry": 64653,
+      "harvestXp": 51.5,
+      "checkXp": 0,
+      "produce": 14836,
+      "lives": 3,
+      "yield": 3,
+      "low": 48,
+      "high": 80,
+      "evidence": {
+        "rest": "seed14870",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5298,
+      "plant": 5298,
+      "name": "Avantoe seed",
+      "family": 6,
+      "level": 50,
+      "entry": 64654,
+      "harvestXp": 61.5,
+      "checkXp": 0,
+      "produce": 211,
+      "lives": 3,
+      "yield": 3,
+      "low": 50,
+      "high": 80,
+      "evidence": {
+        "rest": "seed5298",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5299,
+      "plant": 5299,
+      "name": "Kwuarm seed",
+      "family": 6,
+      "level": 56,
+      "entry": 64655,
+      "harvestXp": 78,
+      "checkXp": 0,
+      "produce": 213,
+      "lives": 3,
+      "yield": 3,
+      "low": 54,
+      "high": 80,
+      "evidence": {
+        "rest": "seed5299",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 37952,
+      "plant": 37952,
+      "name": "Bloodweed seed",
+      "family": 6,
+      "level": 57,
+      "entry": 64656,
+      "harvestXp": 81.4,
+      "checkXp": 0,
+      "produce": 37975,
+      "lives": 3,
+      "yield": 3,
+      "low": 57,
+      "high": 88,
+      "evidence": {
+        "rest": "seed37952",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5300,
+      "plant": 5300,
+      "name": "Snapdragon seed",
+      "family": 6,
+      "level": 62,
+      "entry": 64657,
+      "harvestXp": 98.5,
+      "checkXp": 0,
+      "produce": 3051,
+      "lives": 3,
+      "yield": 3,
+      "low": 57,
+      "high": 80,
+      "evidence": {
+        "rest": "seed5300",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5301,
+      "plant": 5301,
+      "name": "Cadantine seed",
+      "family": 6,
+      "level": 67,
+      "entry": 64658,
+      "harvestXp": 120,
+      "checkXp": 0,
+      "produce": 215,
+      "lives": 3,
+      "yield": 3,
+      "low": 60,
+      "high": 80,
+      "evidence": {
+        "rest": "seed5301",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5302,
+      "plant": 5302,
+      "name": "Lantadyme seed",
+      "family": 6,
+      "level": 73,
+      "entry": 64659,
+      "harvestXp": 151.5,
+      "checkXp": 0,
+      "produce": 2485,
+      "lives": 3,
+      "yield": 3,
+      "low": 64,
+      "high": 80,
+      "evidence": {
+        "rest": "seed5302",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 48201,
+      "plant": 48201,
+      "name": "Arbuck seed",
+      "family": 6,
+      "level": 77,
+      "entry": 64660,
+      "harvestXp": 205.6,
+      "checkXp": 0,
+      "produce": 48243,
+      "lives": 3,
+      "yield": 3,
+      "low": 60,
+      "high": 88,
+      "evidence": {
+        "rest": "seed48201",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5303,
+      "plant": 5303,
+      "name": "Dwarf weed seed",
+      "family": 6,
+      "level": 79,
+      "entry": 64661,
+      "harvestXp": 192,
+      "checkXp": 0,
+      "produce": 217,
+      "lives": 3,
+      "yield": 3,
+      "low": 67,
+      "high": 80,
+      "evidence": {
+        "rest": "seed5303",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5304,
+      "plant": 5304,
+      "name": "Torstol seed",
+      "family": 6,
+      "level": 85,
+      "entry": 64662,
+      "harvestXp": 224.5,
+      "checkXp": 0,
+      "produce": 219,
+      "lives": 3,
+      "yield": 3,
+      "low": 71,
+      "high": 80,
+      "evidence": {
+        "rest": "seed5304",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 21621,
+      "plant": 21621,
+      "name": "Fellstalk seed",
+      "family": 6,
+      "level": 91,
+      "entry": 64663,
+      "harvestXp": 315.6,
+      "checkXp": 0,
+      "produce": 21626,
+      "lives": 3,
+      "yield": 3,
+      "low": 15,
+      "high": 90,
+      "evidence": {
+        "rest": "seed21621",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5305,
+      "plant": 5305,
+      "name": "Barley seed",
+      "family": 2,
+      "level": 3,
+      "entry": 64615,
+      "harvestXp": 9.5,
+      "checkXp": 0,
+      "produce": 6006,
+      "lives": 3,
+      "yield": 3,
+      "low": 103,
+      "high": 180,
+      "payment": {
+        "name": "Compost",
+        "amount": 3
+      },
+      "evidence": {
+        "rest": "seed5305",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5307,
+      "plant": 5307,
+      "name": "Hammerstone seed",
+      "family": 2,
+      "level": 4,
+      "entry": 64617,
+      "harvestXp": 10,
+      "checkXp": 0,
+      "produce": 5994,
+      "lives": 3,
+      "yield": 3,
+      "low": 104,
+      "high": 180,
+      "payment": {
+        "name": "Marigolds",
+        "amount": 1
+      },
+      "evidence": {
+        "rest": "seed5307",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5308,
+      "plant": 5308,
+      "name": "Asgarnian seed",
+      "family": 2,
+      "level": 8,
+      "entry": 64618,
+      "harvestXp": 12,
+      "checkXp": 0,
+      "produce": 5996,
+      "lives": 3,
+      "yield": 3,
+      "low": 108,
+      "high": 180,
+      "payment": {
+        "name": "Onions (10)",
+        "amount": 1
+      },
+      "evidence": {
+        "rest": "seed5308",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 60670,
+      "plant": 60670,
+      "name": "Wendlewick seed",
+      "family": 2,
+      "level": 11,
+      "entry": 64619,
+      "harvestXp": 0,
+      "checkXp": 0,
+      "produce": 60664,
+      "payment": {
+        "name": "Redberries",
+        "amount": 4
+      },
+      "evidence": {
+        "rest": "seed60670",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints",
+        "unresolved": "seed60670Unknown"
+      },
+      "unresolved": "No verified number of harvest actions"
+    },
+    {
+      "seed": 5306,
+      "plant": 5306,
+      "name": "Jute seed",
+      "family": 2,
+      "level": 13,
+      "entry": 64616,
+      "harvestXp": 14.5,
+      "checkXp": 0,
+      "produce": 5931,
+      "lives": 3,
+      "yield": 3,
+      "low": 113,
+      "high": 180,
+      "payment": {
+        "name": "Barley malt",
+        "amount": 6
+      },
+      "evidence": {
+        "rest": "seed5306",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5309,
+      "plant": 5309,
+      "name": "Yanillian seed",
+      "family": 2,
+      "level": 16,
+      "entry": 64620,
+      "harvestXp": 16,
+      "checkXp": 0,
+      "produce": 5998,
+      "lives": 3,
+      "yield": 3,
+      "low": 116,
+      "high": 180,
+      "payment": {
+        "name": "Tomatoes (5)",
+        "amount": 1
+      },
+      "evidence": {
+        "rest": "seed5309",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5310,
+      "plant": 5310,
+      "name": "Krandorian seed",
+      "family": 2,
+      "level": 21,
+      "entry": 64621,
+      "harvestXp": 19.5,
+      "checkXp": 0,
+      "produce": 6000,
+      "lives": 3,
+      "yield": 3,
+      "low": 121,
+      "high": 180,
+      "payment": {
+        "name": "Cabbages (10)",
+        "amount": 3
+      },
+      "evidence": {
+        "rest": "seed5310",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5311,
+      "plant": 5311,
+      "name": "Wildblood seed",
+      "family": 2,
+      "level": 28,
+      "entry": 64622,
+      "harvestXp": 26,
+      "checkXp": 0,
+      "produce": 6002,
+      "lives": 3,
+      "yield": 3,
+      "low": 128,
+      "high": 180,
+      "payment": {
+        "name": "Nasturtiums",
+        "amount": 1
+      },
+      "evidence": {
+        "rest": "seed5311",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 58882,
+      "plant": 58882,
+      "name": "Grapevine seed",
+      "family": 2,
+      "level": 49,
+      "entry": 64625,
+      "harvestXp": 48,
+      "checkXp": 0,
+      "produce": 1987,
+      "lives": 3,
+      "low": 120,
+      "high": 180,
+      "payment": {
+        "name": "Sweetcorn",
+        "amount": 9
+      },
+      "evidence": {
+        "rest": "seed58882",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints",
+        "unresolved": "seed58882Unknown"
+      },
+      "unresolved": "Special harvest, frame or produce alternatives need their own verified interaction"
+    },
+    {
+      "seed": 28263,
+      "plant": 28263,
+      "name": "Reed seed",
+      "family": 2,
+      "level": 78,
+      "entry": 64623,
+      "harvestXp": 190,
+      "checkXp": 0,
+      "produce": 28312,
+      "lives": 3,
+      "yield": 3,
+      "low": 1,
+      "high": 1,
+      "payment": {
+        "name": "Asgarnian hops",
+        "amount": 15
+      },
+      "evidence": {
+        "rest": "seed28263",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints",
+        "unresolved": "seed28263Unknown"
+      },
+      "unresolved": "Special harvest, frame or produce alternatives need their own verified interaction"
+    },
+    {
+      "seed": 28264,
+      "plant": 28264,
+      "name": "Godly grapevine seed",
+      "family": 2,
+      "level": 95,
+      "entry": 64624,
+      "harvestXp": 330,
+      "checkXp": 0,
+      "produce": 28308,
+      "lives": 3,
+      "yield": 2,
+      "low": 1,
+      "high": 1,
+      "payment": {
+        "name": "Krandorian hops",
+        "amount": 15
+      },
+      "evidence": {
+        "rest": "seed28264",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints",
+        "unresolved": "seed28264Unknown"
+      },
+      "unresolved": "Special harvest, frame or produce alternatives need their own verified interaction"
+    },
+    {
+      "seed": 5101,
+      "plant": 5101,
+      "name": "Redberry seed",
+      "family": 5,
+      "level": 10,
+      "entry": 64626,
+      "harvestXp": 4.5,
+      "checkXp": 64,
+      "produce": 1951,
+      "picks": 4,
+      "yield": 4,
+      "regrow": 20,
+      "payment": {
+        "name": "Cabbages (10)",
+        "amount": 4
+      },
+      "evidence": {
+        "rest": "seed5101",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5102,
+      "plant": 5102,
+      "name": "Cadavaberry seed",
+      "family": 5,
+      "level": 22,
+      "entry": 64627,
+      "harvestXp": 7,
+      "checkXp": 102.5,
+      "produce": 753,
+      "picks": 4,
+      "yield": 4,
+      "regrow": 20,
+      "payment": {
+        "name": "Tomatoes (5)",
+        "amount": 3
+      },
+      "evidence": {
+        "rest": "seed5102",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5103,
+      "plant": 5103,
+      "name": "Dwellberry seed",
+      "family": 5,
+      "level": 36,
+      "entry": 64628,
+      "harvestXp": 12,
+      "checkXp": 177.5,
+      "produce": 2126,
+      "picks": 4,
+      "yield": 4,
+      "regrow": 20,
+      "payment": {
+        "name": "Strawberries (5)",
+        "amount": 3
+      },
+      "evidence": {
+        "rest": "seed5103",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5104,
+      "plant": 5104,
+      "name": "Jangerberry seed",
+      "family": 5,
+      "level": 48,
+      "entry": 64629,
+      "harvestXp": 19,
+      "checkXp": 284.5,
+      "produce": 247,
+      "picks": 4,
+      "yield": 4,
+      "regrow": 20,
+      "payment": {
+        "name": "Watermelon",
+        "amount": 6
+      },
+      "evidence": {
+        "rest": "seed5104",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5105,
+      "plant": 5105,
+      "name": "Whiteberry seed",
+      "family": 5,
+      "level": 59,
+      "entry": 64630,
+      "harvestXp": 29,
+      "checkXp": 437.5,
+      "produce": 239,
+      "picks": 4,
+      "yield": 4,
+      "regrow": 20,
+      "payment": {
+        "name": "Bittercap mushroom",
+        "amount": 8
+      },
+      "evidence": {
+        "rest": "seed5105",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5106,
+      "plant": 5106,
+      "name": "Poison ivy seed",
+      "family": 5,
+      "level": 70,
+      "entry": 64631,
+      "harvestXp": 45,
+      "checkXp": 675,
+      "produce": 6018,
+      "picks": 4,
+      "yield": 4,
+      "regrow": 20,
+      "evidence": {
+        "rest": "seed5106",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 28266,
+      "plant": 28266,
+      "name": "Barberry seed",
+      "family": 5,
+      "level": 77,
+      "entry": 64632,
+      "harvestXp": 50,
+      "checkXp": 1600,
+      "picks": 1,
+      "payment": {
+        "name": "Hammerstone hops",
+        "amount": 15
+      },
+      "evidence": {
+        "rest": "seed28266",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints",
+        "unresolved": "seed28266Unknown"
+      },
+      "unresolved": "Special harvest, frame or produce alternatives need their own verified interaction; No single produce in cache enum 17713"
+    },
+    {
+      "seed": 5312,
+      "plant": 5370,
+      "name": "Acorn",
+      "family": 1,
+      "level": 15,
+      "entry": 64676,
+      "harvestXp": 0,
+      "checkXp": 467.5,
+      "payment": {
+        "name": "Tomatoes (5)",
+        "amount": 1
+      },
+      "evidence": {
+        "rest": "seed5312",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5313,
+      "plant": 5371,
+      "name": "Willow seed",
+      "family": 1,
+      "level": 30,
+      "entry": 64677,
+      "harvestXp": 0,
+      "checkXp": 1456.5,
+      "yield": 6,
+      "payment": {
+        "name": "Apples (5)",
+        "amount": 1
+      },
+      "evidence": {
+        "rest": "seed5313",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5314,
+      "plant": 5372,
+      "name": "Maple seed",
+      "family": 1,
+      "level": 45,
+      "entry": 64678,
+      "harvestXp": 0,
+      "checkXp": 3403.4,
+      "payment": {
+        "name": "Oranges (5)",
+        "amount": 1
+      },
+      "evidence": {
+        "rest": "seed5314",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5315,
+      "plant": 5373,
+      "name": "Yew seed",
+      "family": 1,
+      "level": 60,
+      "entry": 64679,
+      "harvestXp": 0,
+      "checkXp": 7069.9,
+      "payment": {
+        "name": "Cactus spine",
+        "amount": 10
+      },
+      "evidence": {
+        "rest": "seed5315",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5316,
+      "plant": 5374,
+      "name": "Magic seed",
+      "family": 1,
+      "level": 75,
+      "entry": 64680,
+      "harvestXp": 0,
+      "checkXp": 13768.3,
+      "payment": {
+        "name": "Coconut",
+        "amount": 25
+      },
+      "evidence": {
+        "rest": "seed5316",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5283,
+      "plant": 5496,
+      "name": "Apple tree seed",
+      "family": 4,
+      "level": 27,
+      "entry": 64683,
+      "harvestXp": 8.5,
+      "checkXp": 1199.5,
+      "produce": 1955,
+      "picks": 6,
+      "yield": 6,
+      "regrow": 40,
+      "payment": {
+        "name": "Sweetcorn",
+        "amount": 9
+      },
+      "evidence": {
+        "rest": "seed5283",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5284,
+      "plant": 5497,
+      "name": "Banana tree seed",
+      "family": 4,
+      "level": 33,
+      "entry": 64684,
+      "harvestXp": 10.5,
+      "checkXp": 1750.5,
+      "produce": 1963,
+      "picks": 6,
+      "yield": 6,
+      "regrow": 40,
+      "payment": {
+        "name": "Apples (5)",
+        "amount": 4
+      },
+      "evidence": {
+        "rest": "seed5284",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5285,
+      "plant": 5498,
+      "name": "Orange tree seed",
+      "family": 4,
+      "level": 39,
+      "entry": 64685,
+      "harvestXp": 13.5,
+      "checkXp": 2470.2,
+      "produce": 2108,
+      "picks": 6,
+      "yield": 6,
+      "regrow": 40,
+      "payment": {
+        "name": "Strawberries (5)",
+        "amount": 3
+      },
+      "evidence": {
+        "rest": "seed5285",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5286,
+      "plant": 5499,
+      "name": "Curry tree seed",
+      "family": 4,
+      "level": 42,
+      "entry": 64686,
+      "harvestXp": 15,
+      "checkXp": 2906.9,
+      "produce": 5970,
+      "picks": 6,
+      "yield": 6,
+      "regrow": 40,
+      "payment": {
+        "name": "Bananas (5)",
+        "amount": 5
+      },
+      "evidence": {
+        "rest": "seed5286",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5287,
+      "plant": 5500,
+      "name": "Pineapple seed",
+      "family": 4,
+      "level": 51,
+      "entry": 64687,
+      "harvestXp": 21.5,
+      "checkXp": 4605.7,
+      "produce": 2114,
+      "picks": 6,
+      "yield": 6,
+      "regrow": 40,
+      "payment": {
+        "name": "Watermelon",
+        "amount": 10
+      },
+      "evidence": {
+        "rest": "seed5287",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5288,
+      "plant": 5501,
+      "name": "Papaya tree seed",
+      "family": 4,
+      "level": 57,
+      "entry": 64688,
+      "harvestXp": 27,
+      "checkXp": 6146.4,
+      "produce": 5972,
+      "picks": 6,
+      "yield": 6,
+      "regrow": 40,
+      "payment": {
+        "name": "Pineapple",
+        "amount": 10
+      },
+      "evidence": {
+        "rest": "seed5288",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5289,
+      "plant": 5502,
+      "name": "Palm tree seed",
+      "family": 4,
+      "level": 68,
+      "entry": 64689,
+      "harvestXp": 41.5,
+      "checkXp": 10150.1,
+      "produce": 5974,
+      "picks": 6,
+      "yield": 6,
+      "regrow": 40,
+      "payment": {
+        "name": "Papaya fruit",
+        "amount": 15
+      },
+      "evidence": {
+        "rest": "seed5289",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5280,
+      "plant": 5280,
+      "name": "Cactus seed",
+      "family": 10,
+      "level": 55,
+      "entry": 64671,
+      "harvestXp": 25,
+      "checkXp": 374,
+      "produce": 6016,
+      "picks": 3,
+      "yield": 3,
+      "regrow": 20,
+      "payment": {
+        "name": "Cadava berries",
+        "amount": 6
+      },
+      "evidence": {
+        "rest": "seed5280",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 28259,
+      "plant": 28259,
+      "name": "Prickly pear seed",
+      "family": 10,
+      "level": 76,
+      "entry": 64673,
+      "harvestXp": 50,
+      "checkXp": 2250,
+      "picks": 1,
+      "payment": {
+        "name": "Jangerberries",
+        "amount": 15
+      },
+      "evidence": {
+        "rest": "seed28259",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints",
+        "unresolved": "seed28259Unknown"
+      },
+      "unresolved": "Special harvest, frame or produce alternatives need their own verified interaction; No single produce in cache enum 17713"
+    },
+    {
+      "seed": 28258,
+      "plant": 28258,
+      "name": "Potato cactus seed",
+      "family": 10,
+      "level": 86,
+      "entry": 64672,
+      "harvestXp": 93,
+      "checkXp": 2700,
+      "produce": 3138,
+      "picks": 3,
+      "yield": 3,
+      "regrow": 20,
+      "payment": {
+        "name": "Watermelon",
+        "amount": 10
+      },
+      "evidence": {
+        "rest": "seed28258",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5282,
+      "plant": 5282,
+      "name": "Bittercap mushroom spore",
+      "family": 8,
+      "level": 53,
+      "entry": 64666,
+      "harvestXp": 57.7,
+      "checkXp": 0,
+      "produce": 6004,
+      "picks": 6,
+      "yield": 6,
+      "evidence": {
+        "rest": "seed5282",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 21620,
+      "plant": 21620,
+      "name": "Morchella mushroom spore",
+      "family": 8,
+      "level": 74,
+      "entry": 64668,
+      "harvestXp": 77.7,
+      "checkXp": 0,
+      "produce": 21622,
+      "picks": 9,
+      "yield": 9,
+      "evidence": {
+        "rest": "seed21620",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 48765,
+      "plant": 48765,
+      "name": "Stinkshroom spore",
+      "family": 8,
+      "level": 103,
+      "entry": 64669,
+      "harvestXp": 8076.6,
+      "checkXp": 0,
+      "produce": 48712,
+      "picks": 1,
+      "yield": 45,
+      "evidence": {
+        "rest": "seed48765",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 48766,
+      "plant": 48766,
+      "name": "Tombshroom spore",
+      "family": 8,
+      "level": 109,
+      "entry": 64670,
+      "harvestXp": 9032.4,
+      "checkXp": 0,
+      "produce": 48711,
+      "picks": 1,
+      "yield": 20,
+      "evidence": {
+        "rest": "seed48766",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5281,
+      "plant": 5281,
+      "name": "Cave nightshade seed",
+      "family": 9,
+      "level": 63,
+      "entry": 64664,
+      "harvestXp": 330,
+      "checkXp": 0,
+      "produce": 2398,
+      "lives": 3,
+      "yield": 3,
+      "low": 120,
+      "high": 180,
+      "evidence": {
+        "rest": "seed5281",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5290,
+      "plant": 5503,
+      "name": "Calquat tree seed",
+      "family": 11,
+      "level": 72,
+      "entry": 64690,
+      "harvestXp": 48.5,
+      "checkXp": 12096,
+      "produce": 5980,
+      "picks": 6,
+      "yield": 6,
+      "regrow": 40,
+      "payment": {
+        "name": "Poison ivy berries",
+        "amount": 8
+      },
+      "evidence": {
+        "rest": "seed5290",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 48763,
+      "plant": 48763,
+      "name": "Dragonfruit seed",
+      "family": 10,
+      "level": 95,
+      "entry": 64674,
+      "harvestXp": 259.4,
+      "checkXp": 5888.7,
+      "produce": 48771,
+      "picks": 3,
+      "yield": 3,
+      "regrow": 20,
+      "payment": {
+        "name": "Potato cactus",
+        "amount": 8
+      },
+      "evidence": {
+        "rest": "seed48763",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 48764,
+      "plant": 48764,
+      "name": "Golden dragonfruit seed",
+      "family": 10,
+      "level": 116,
+      "entry": 64675,
+      "harvestXp": 2719.6,
+      "checkXp": 19401.1,
+      "produce": 48773,
+      "picks": 3,
+      "yield": 3,
+      "regrow": 20,
+      "payment": {
+        "name": "Guarana",
+        "amount": 3
+      },
+      "evidence": {
+        "rest": "seed48764",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 48718,
+      "plant": 48718,
+      "name": "Avocado seed",
+      "family": 5,
+      "level": 99,
+      "entry": 64635,
+      "harvestXp": 385.1,
+      "checkXp": 3957.4,
+      "produce": 48578,
+      "picks": 4,
+      "yield": 4,
+      "regrow": 80,
+      "payment": {
+        "name": "Chocolatey milk",
+        "amount": 6
+      },
+      "evidence": {
+        "rest": "seed48718",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 48716,
+      "plant": 48716,
+      "name": "Mango seed",
+      "family": 5,
+      "level": 105,
+      "entry": 64633,
+      "harvestXp": 540,
+      "checkXp": 4774,
+      "produce": 48580,
+      "picks": 4,
+      "yield": 4,
+      "regrow": 80,
+      "payment": {
+        "name": "Avocado",
+        "amount": 3
+      },
+      "evidence": {
+        "rest": "seed48716",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 48717,
+      "plant": 48717,
+      "name": "Lychee seed",
+      "family": 5,
+      "level": 111,
+      "entry": 64634,
+      "harvestXp": 601.4,
+      "checkXp": 7049.7,
+      "produce": 48582,
+      "picks": 4,
+      "yield": 4,
+      "regrow": 80,
+      "payment": {
+        "name": "Ciku",
+        "amount": 4
+      },
+      "evidence": {
+        "rest": "seed48717",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 48769,
+      "plant": 48709,
+      "name": "Ciku seed",
+      "family": 4,
+      "level": 101,
+      "entry": 64693,
+      "harvestXp": 1048.8,
+      "checkXp": 22046.3,
+      "produce": 48584,
+      "picks": 3,
+      "yield": 6,
+      "regrow": 40,
+      "payment": {
+        "name": "Zygomite fruit",
+        "amount": 6
+      },
+      "evidence": {
+        "rest": "seed48769",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 48767,
+      "plant": 48705,
+      "name": "Guarana seed",
+      "family": 4,
+      "level": 107,
+      "entry": 64691,
+      "harvestXp": 1339.8,
+      "checkXp": 28157.9,
+      "produce": 48588,
+      "picks": 3,
+      "yield": 6,
+      "regrow": 40,
+      "payment": {
+        "name": "Tombshroom",
+        "amount": 11
+      },
+      "evidence": {
+        "rest": "seed48767",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 48768,
+      "plant": 48707,
+      "name": "Carambola seed",
+      "family": 4,
+      "level": 113,
+      "entry": 64692,
+      "harvestXp": 1795,
+      "checkXp": 35057.9,
+      "produce": 48586,
+      "picks": 3,
+      "yield": 6,
+      "regrow": 40,
+      "payment": {
+        "name": "Dragonfruit",
+        "amount": 9
+      },
+      "evidence": {
+        "rest": "seed48768",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 5317,
+      "plant": 5375,
+      "name": "Spirit seed",
+      "family": 12,
+      "level": 83,
+      "entry": 64681,
+      "harvestXp": 0,
+      "checkXp": 19301.8,
+      "payment": {
+        "name": "Monkey nuts",
+        "amount": 5
+      },
+      "evidence": {
+        "rest": "seed5317",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 64003,
+      "plant": 64003,
+      "name": "Bogwart spore",
+      "family": 8,
+      "level": 69,
+      "entry": 64667,
+      "harvestXp": 68.6,
+      "checkXp": 0,
+      "produce": 63990,
+      "picks": 6,
+      "evidence": {
+        "rest": "seed64003",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints"
+      }
+    },
+    {
+      "seed": 64002,
+      "plant": 64002,
+      "name": "Mourning lily seed",
+      "family": 9,
+      "level": 96,
+      "entry": 64665,
+      "harvestXp": 939,
+      "checkXp": 0,
+      "produce": 63992,
+      "lives": 3,
+      "evidence": {
+        "rest": "seed64002",
+        "level": "cache",
+        "plant": "cache",
+        "entry": "cache",
+        "produce": "cache",
+        "low": "endpoints",
+        "high": "endpoints",
+        "unresolved": "seed64002Unknown"
+      },
+      "unresolved": "No published yield endpoints"
+    }
+  ]
+}

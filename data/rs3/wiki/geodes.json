@@ -1,0 +1,12 @@
+{
+ "about": "What geodes have in them. Metamorphic geodes are left out: they always give a strange or golden rock first, which belongs to a collection we don't have.",
+ "licence": "RuneScape Wiki, CC BY-NC-SA 3.0 (https://runescape.wiki); kept apart from the code",
+ "evidence": {
+  "sedimentary": { "revision": 952, "source": "RuneScape Wiki \"Sedimentary geode\" revision 37258373", "confidence": "DOCUMENTED" },
+  "igneous": { "revision": 952, "source": "RuneScape Wiki \"Igneous geode\" revision 37258374", "confidence": "DOCUMENTED" }
+ },
+ "records": [
+  {"item":44816,"name":"Sedimentary geode","table":[{"item":12183,"least":1,"most":1,"weight":100,"of":200},{"item":1625,"least":1,"most":1,"weight":40,"of":200},{"item":1627,"least":1,"most":1,"weight":25,"of":200},{"item":1629,"least":1,"most":1,"weight":15,"of":200},{"item":1623,"least":1,"most":1,"weight":10,"of":200},{"item":1621,"least":1,"most":1,"weight":5,"of":200},{"item":1619,"least":1,"most":1,"weight":3,"of":200},{"item":1617,"least":1,"most":1,"weight":2,"of":200}],"evidence":"sedimentary"},
+  {"item":44817,"name":"Igneous geode","table":[{"item":12183,"least":1,"most":1,"weight":50,"of":100},{"item":1625,"least":1,"most":1,"weight":5,"of":100},{"item":1627,"least":1,"most":1,"weight":6,"of":100},{"item":1629,"least":1,"most":1,"weight":7,"of":100},{"item":1623,"least":1,"most":1,"weight":8,"of":100},{"item":1621,"least":1,"most":1,"weight":9,"of":100},{"item":1619,"least":1,"most":1,"weight":8,"of":100},{"item":1617,"least":1,"most":1,"weight":5,"of":100},{"item":1631,"least":1,"most":1,"weight":2,"of":100}],"evidence":"igneous"}
+ ]
+}

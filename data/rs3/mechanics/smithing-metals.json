@@ -1,0 +1,20 @@
+{
+  "about": "From which Smithing level each metal is easier to work. `smeltFaster`: a bar takes 25% and 50% less time; `heatFaster`: a forge heats 33% and 66% faster; `hotter`: the most heat is 50 and 100 more; `startsHot`: what is begun starts at full heat; `harder`: a blow does 10% more; `extraBar`: 10% chance of a second bar.",
+  "evidence": {
+    "script": {"revision": 952, "source": "cache 20261212, client script 2546", "confidence": "DOCUMENTED"},
+    "guide": {"revision": 952, "source": "cache 20261212, skill guide of Smithing (structs 43083 to 43171 and 50130 to 50138)", "confidence": "DOCUMENTED"}
+  },
+  "records": [
+    {"name": "bronze", "bar": 2349, "smeltFaster": [2, 5], "heatFaster": [3, 7], "hotter": [4], "startsHot": 6, "harder": 8, "extraBar": 9, "evidence": {"heatFaster": "script", "hotter": "script", "rest": "guide"}},
+    {"name": "iron", "bar": 2351, "smeltFaster": [14, 17], "heatFaster": [12, 18], "hotter": [11, 15], "startsHot": 16, "harder": 13, "extraBar": 19, "evidence": {"heatFaster": "script", "hotter": "script", "rest": "guide"}},
+    {"name": "steel", "bar": 2353, "smeltFaster": [21, 23], "heatFaster": [22, 26], "hotter": [24, 29], "startsHot": 28, "harder": 25, "extraBar": 27, "evidence": {"heatFaster": "script", "hotter": "script", "rest": "guide"}},
+    {"name": "mithril", "bar": 2359, "smeltFaster": [31, 37], "heatFaster": [35, 39], "hotter": [32, 33], "startsHot": 36, "harder": 34, "extraBar": 38, "evidence": {"heatFaster": "script", "hotter": "script", "rest": "guide"}},
+    {"name": "adamant", "bar": 2361, "smeltFaster": [46, 48], "heatFaster": [42, 44], "hotter": [43, 45], "startsHot": 41, "harder": 49, "extraBar": 47, "evidence": {"heatFaster": "script", "hotter": "script", "rest": "guide"}},
+    {"name": "rune", "bar": 2363, "smeltFaster": [53, 56], "heatFaster": [54, 58], "hotter": [52, 55], "startsHot": 59, "harder": 51, "extraBar": 57, "evidence": {"heatFaster": "script", "hotter": "script", "rest": "guide"}},
+    {"name": "orikalkum", "bar": 44838, "smeltFaster": [61, 65], "heatFaster": [67, 69], "hotter": [64, 66], "startsHot": 63, "harder": 68, "extraBar": 62, "evidence": {"heatFaster": "script", "hotter": "script", "rest": "guide"}},
+    {"name": "necronium", "bar": 44840, "smeltFaster": [75, 77], "heatFaster": [73, 78], "hotter": [71, 79], "startsHot": 76, "harder": 72, "extraBar": 74, "evidence": {"heatFaster": "script", "hotter": "script", "rest": "guide"}},
+    {"name": "bane", "bar": 44842, "smeltFaster": [86, 89], "heatFaster": [82, 85], "hotter": [84, 88], "startsHot": 87, "harder": 83, "extraBar": 81, "evidence": {"heatFaster": "script", "hotter": "script", "rest": "guide"}},
+    {"name": "elder rune", "bar": 44844, "smeltFaster": [91, 94], "heatFaster": [93, 96], "hotter": [95, 97], "startsHot": 98, "harder": 99, "extraBar": 92, "evidence": {"heatFaster": "script", "hotter": "script", "rest": "guide"}},
+    {"name": "primal", "bar": 57435, "smeltFaster": [101, 106], "heatFaster": [104, 107], "hotter": [102, 109], "startsHot": 108, "harder": 105, "extraBar": 103, "evidence": {"heatFaster": "script", "hotter": "script", "rest": "guide"}}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "about": "Fishing spots: which of the cache's structs says what they give (levels, fish in the order they are tried, bait, animation), and the tools that will do: these items, or every item of a category.",
+  "evidence": {
+    "cache": {
+      "revision": 952,
+      "source": "cache 20261212: structs 2631 to 2721 and the game's own names of npcs and structs' params (archive 67), e.g. lumbridge_freshfish_lure and fishingspot_fish_1",
+      "confidence": "DOCUMENTED"
+    },
+    "tool": {
+      "revision": 952,
+      "source": "the method of the struct (param 1997), matched with its animation and the options of the npcs; harpoons have no animation there, so human_harpoon_2013_update by its name",
+      "confidence": "DERIVED"
+    }
+  },
+  "records": [
+    {"name":"crayfish cage","struct":2631,"option":"Cage","npcs":[14907,32756,33050,33124,33125,33182],"tools":[13431],"evidence":{"struct":"cache","option":"cache","npcs":"cache","rest":"tool"}},
+    {"name":"small net","struct":2632,"option":"Net","npcs":[15659,33053,33055,33057,33061,33065,33069,33089,33094,33098,33104,33116,33126,33176,33177,33185],"tools":[303],"evidence":{"struct":"cache","option":"cache","npcs":"cache","rest":"tool"}},
+    {"name":"sea bait","struct":2633,"option":"Bait","npcs":[15660,33054,33056,33058,33062,33066,33070,33090,33095,33099,33105,33117,33127,33175,33186],"tools":[307],"evidence":{"struct":"cache","option":"cache","npcs":"cache","rest":"tool"}},
+    {"name":"lure","struct":2634,"option":"Lure","npcs":[33051,33059,33063,33067,33075,33077,33083,33085,33087,33102,33118,33143,33145,33155,33157,33183,33193,33196],"tools":[309],"evidence":{"struct":"cache","option":"cache","npcs":"cache","rest":"tool"}},
+    {"name":"river bait","struct":2635,"option":"Bait","npcs":[33052,33060,33064,33068,33076,33078,33084,33086,33088,33103,33119,33144,33146,33156,33158,33184,33194,33197],"tools":[307],"evidence":{"struct":"cache","option":"cache","npcs":"cache","rest":"tool"}},
+    {"name":"lobster pot","struct":2712,"option":"Cage","npcs":[17766,33071,33079,33100,33106,33114,33128,33132,33136,33149,33151,33153,33161,33163,33165,33167,33187,33189],"tools":[301],"evidence":{"struct":"cache","option":"cache","npcs":"cache","rest":"tool"}},
+    {"name":"harpoon","struct":2713,"option":"Harpoon","npcs":[19461,33072,33080,33101,33107,33115,33129,33133,33137,33150,33152,33154,33162,33164,33166,33168,33188,33190],"category":4555,"animation":24878,"evidence":{"struct":"cache","option":"cache","npcs":"cache","rest":"tool"}},
+    {"name":"big net","struct":2718,"option":"Net","npcs":[17113,33073,33081,33096,33110,33112,33130,33134,33138,33140,33147,33159,33169,33171,33173,33191],"tools":[305],"evidence":{"struct":"cache","option":"cache","npcs":"cache","rest":"tool"}},
+    {"name":"shark harpoon","struct":2717,"option":"Harpoon","npcs":[17674,33074,33082,33097,33111,33113,33131,33135,33139,33141,33148,33160,33170,33172,33174,33192],"category":4555,"animation":24878,"evidence":{"struct":"cache","option":"cache","npcs":"cache","rest":"tool"}},
+    {"name":"monkfish net","struct":2721,"option":"Net","npcs":[33091],"tools":[303],"evidence":{"struct":"cache","option":"cache","npcs":"cache","rest":"tool"}}
+  ]
+}

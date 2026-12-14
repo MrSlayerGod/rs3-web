@@ -1,0 +1,41 @@
+{
+  "about": "What a fish is worth and the chance of catching it, at level 1 and 99, of 256. `ticks` from one try to the next. Levels, bait and the order of trying are in the cache (mechanics/fishing-spots.json).",
+  "licence": "CC BY-NC-SA 3.0",
+  "evidence": {
+    "page": {
+      "revision": 952,
+      "source": "wiki Module:Fishing chance calculator/data, revision 37333686; ticks: wiki Fishing, revision 37299589",
+      "confidence": "DOCUMENTED"
+    },
+    "patch": {
+      "revision": 952,
+      "source": "wiki Update:December 2nd Mega-Patch Notes, revision 37325537, and Module:Fishing chance calculator/data, revision 37333686, which agree",
+      "confidence": "DOCUMENTED"
+    },
+    "raised": {
+      "revision": 952,
+      "source": "wiki Module:Fishing chance calculator/data, revision 37333686",
+      "confidence": "UNRESOLVED",
+      "note": "The patch of 2 December 2026 made herring easier without giving a number, and the module may still have the older one."
+    }
+  },
+  "records": [
+    {"item":13435,"name":"crayfish","xp":10,"low":64,"high":256,"ticks":4,"evidence":"patch"},
+    {"item":317,"name":"shrimps","xp":10,"low":64,"high":256,"ticks":4,"evidence":"patch"},
+    {"item":321,"name":"anchovies","xp":40,"low":24,"high":128,"ticks":4,"evidence":"page"},
+    {"item":327,"name":"sardine","xp":20,"low":48,"high":192,"ticks":4,"evidence":"patch"},
+    {"item":345,"name":"herring","xp":30,"low":24,"high":128,"ticks":4,"evidence":"raised"},
+    {"item":335,"name":"trout","xp":50,"low":32,"high":192,"ticks":4,"evidence":"page"},
+    {"item":331,"name":"salmon","xp":70,"low":16,"high":96,"ticks":4,"evidence":"page"},
+    {"item":349,"name":"pike","xp":60,"low":16,"high":96,"ticks":4,"evidence":"page"},
+    {"item":377,"name":"lobster","xp":90,"low":6,"high":95,"ticks":4,"evidence":"page"},
+    {"item":359,"name":"tuna","xp":80,"low":8,"high":64,"ticks":5,"evidence":"page"},
+    {"item":371,"name":"swordfish","xp":100,"low":4,"high":48,"ticks":5,"evidence":"page"},
+    {"item":383,"name":"shark","xp":110,"low":3,"high":40,"ticks":5,"evidence":"page"},
+    {"item":34727,"name":"great white shark","xp":130,"low":3,"high":40,"ticks":5,"evidence":"page"},
+    {"item":353,"name":"mackerel","xp":20,"low":46,"high":65,"ticks":4,"evidence":"patch"},
+    {"item":341,"name":"cod","xp":45,"low":8,"high":55,"ticks":4,"evidence":"patch"},
+    {"item":363,"name":"bass","xp":100,"low":3,"high":40,"ticks":4,"evidence":"page"},
+    {"item":7944,"name":"monkfish","xp":120,"low":48,"high":90,"ticks":5,"evidence":"page"}
+  ]
+}

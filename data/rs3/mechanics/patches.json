@@ -1,0 +1,618 @@
+{
+  "about": "Ordinary farming patches discovered from cache morphs and named varbits; growth words remain in the cache. Unverified special patches are not registered.",
+  "evidence": {
+    "cache": {
+      "revision": 952,
+      "source": "Pinned cache 20261212: loc morphs, farming_* varbits, planting enums 17468–17480, item params 90/101/771, growth enums 84/87–89/91/93–97/99/100. Family leads: ValthyronRS3/952 farming-patches-950.tsv; independently checked against cache.",
+      "confidence": "DOCUMENTED"
+    }
+  },
+  "records": [
+    {
+      "loc": 7572,
+      "varbit": 92,
+      "name": "farming_belladonna_varbit",
+      "family": 9,
+      "enum": 84,
+      "menu": 17477,
+      "evidence": "cache"
+    },
+    {
+      "loc": 7577,
+      "varbit": 76,
+      "name": "farming_bush_varbit_1",
+      "family": 5,
+      "enum": 87,
+      "menu": 17470,
+      "health": 85,
+      "evidence": "cache"
+    },
+    {
+      "loc": 7578,
+      "varbit": 77,
+      "name": "farming_bush_varbit_2",
+      "family": 5,
+      "enum": 87,
+      "menu": 17470,
+      "health": 85,
+      "evidence": "cache"
+    },
+    {
+      "loc": 7579,
+      "varbit": 78,
+      "name": "farming_bush_varbit_3",
+      "family": 5,
+      "enum": 87,
+      "menu": 17470,
+      "health": 85,
+      "evidence": "cache"
+    },
+    {
+      "loc": 7580,
+      "varbit": 79,
+      "name": "farming_bush_varbit_4",
+      "family": 5,
+      "enum": 87,
+      "menu": 17470,
+      "health": 85,
+      "evidence": "cache"
+    },
+    {
+      "loc": 7771,
+      "varbit": 18416,
+      "name": "farming_cactus_patch_varbit",
+      "family": 10,
+      "enum": 88,
+      "menu": 17474,
+      "evidence": "cache"
+    },
+    {
+      "loc": 7807,
+      "varbit": 70,
+      "name": "farming_calquat_tree_varbit",
+      "family": 11,
+      "enum": 89,
+      "menu": 17478,
+      "evidence": "cache"
+    },
+    {
+      "loc": 7847,
+      "varbit": 72,
+      "name": "farming_flower_varbit_1",
+      "family": 3,
+      "enum": 91,
+      "menu": 17468,
+      "evidence": "cache"
+    },
+    {
+      "loc": 7848,
+      "varbit": 73,
+      "name": "farming_flower_varbit_2",
+      "family": 3,
+      "enum": 91,
+      "menu": 17468,
+      "evidence": "cache"
+    },
+    {
+      "loc": 7849,
+      "varbit": 74,
+      "name": "farming_flower_varbit_3",
+      "family": 3,
+      "enum": 91,
+      "menu": 17468,
+      "evidence": "cache"
+    },
+    {
+      "loc": 7850,
+      "varbit": 75,
+      "name": "farming_flower_varbit_4",
+      "family": 3,
+      "enum": 91,
+      "menu": 17468,
+      "evidence": "cache"
+    },
+    {
+      "loc": 7962,
+      "varbit": 48,
+      "name": "farming_fruit_tree_varbit_1",
+      "family": 4,
+      "enum": 93,
+      "menu": 17476,
+      "health": 92,
+      "evidence": "cache"
+    },
+    {
+      "loc": 7963,
+      "varbit": 49,
+      "name": "farming_fruit_tree_varbit_2",
+      "family": 4,
+      "enum": 93,
+      "menu": 17476,
+      "health": 92,
+      "evidence": "cache"
+    },
+    {
+      "loc": 7964,
+      "varbit": 50,
+      "name": "farming_fruit_tree_varbit_3",
+      "family": 4,
+      "enum": 93,
+      "menu": 17476,
+      "health": 92,
+      "evidence": "cache"
+    },
+    {
+      "loc": 7965,
+      "varbit": 51,
+      "name": "farming_fruit_tree_varbit_4",
+      "family": 4,
+      "enum": 93,
+      "menu": 17476,
+      "health": 92,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8150,
+      "varbit": 124,
+      "name": "farming_herb_varbit_1",
+      "family": 6,
+      "enum": 94,
+      "menu": 17472,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8151,
+      "varbit": 125,
+      "name": "farming_herb_varbit_2",
+      "family": 6,
+      "enum": 94,
+      "menu": 17472,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8152,
+      "varbit": 126,
+      "name": "farming_herb_varbit_3",
+      "family": 6,
+      "enum": 94,
+      "menu": 17472,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8153,
+      "varbit": 127,
+      "name": "farming_herb_varbit_4",
+      "family": 6,
+      "enum": 94,
+      "menu": 17472,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8173,
+      "varbit": 60,
+      "name": "farming_hops_varbit_1",
+      "family": 2,
+      "enum": 95,
+      "menu": 17469,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8174,
+      "varbit": 61,
+      "name": "farming_hops_varbit_2",
+      "family": 2,
+      "enum": 95,
+      "menu": 17469,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8175,
+      "varbit": 62,
+      "name": "farming_hops_varbit_3",
+      "family": 2,
+      "enum": 95,
+      "menu": 17469,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8176,
+      "varbit": 63,
+      "name": "farming_hops_varbit_4",
+      "family": 2,
+      "enum": 95,
+      "menu": 17469,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8337,
+      "varbit": 45332,
+      "name": "farming_mushroom_patch_varbit",
+      "family": 8,
+      "enum": 96,
+      "menu": 17473,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8338,
+      "varbit": 64,
+      "name": "farming_spirit_tree_varbit_1",
+      "family": 12,
+      "enum": 97,
+      "menu": 17480,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8382,
+      "varbit": 66,
+      "name": "farming_spirit_tree_varbit_2",
+      "family": 12,
+      "enum": 97,
+      "menu": 17480,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8383,
+      "varbit": 68,
+      "name": "farming_spirit_tree_varbit_3",
+      "family": 12,
+      "enum": 97,
+      "menu": 17480,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8388,
+      "varbit": 44,
+      "name": "farming_tree_varbit_1",
+      "family": 1,
+      "enum": 99,
+      "menu": 17475,
+      "health": 98,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8389,
+      "varbit": 45,
+      "name": "farming_tree_varbit_2",
+      "family": 1,
+      "enum": 99,
+      "menu": 17475,
+      "health": 98,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8390,
+      "varbit": 46,
+      "name": "farming_tree_varbit_3",
+      "family": 1,
+      "enum": 99,
+      "menu": 17475,
+      "health": 98,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8391,
+      "varbit": 47,
+      "name": "farming_tree_varbit_4",
+      "family": 1,
+      "enum": 99,
+      "menu": 17475,
+      "health": 98,
+      "evidence": "cache"
+    },
+    {
+      "loc": 8550,
+      "varbit": 52,
+      "name": "farming_veg_varbit_1",
+      "family": 0,
+      "enum": 100,
+      "menu": 17471,
+      "evidence": "cache",
+      "flower": 7847
+    },
+    {
+      "loc": 8551,
+      "varbit": 53,
+      "name": "farming_veg_varbit_2",
+      "family": 0,
+      "enum": 100,
+      "menu": 17471,
+      "evidence": "cache",
+      "flower": 7847
+    },
+    {
+      "loc": 8552,
+      "varbit": 54,
+      "name": "farming_veg_varbit_3",
+      "family": 0,
+      "enum": 100,
+      "menu": 17471,
+      "evidence": "cache",
+      "flower": 7848
+    },
+    {
+      "loc": 8553,
+      "varbit": 55,
+      "name": "farming_veg_varbit_4",
+      "family": 0,
+      "enum": 100,
+      "menu": 17471,
+      "evidence": "cache",
+      "flower": 7848
+    },
+    {
+      "loc": 8554,
+      "varbit": 56,
+      "name": "farming_veg_varbit_5",
+      "family": 0,
+      "enum": 100,
+      "menu": 17471,
+      "evidence": "cache",
+      "flower": 7849
+    },
+    {
+      "loc": 8555,
+      "varbit": 57,
+      "name": "farming_veg_varbit_6",
+      "family": 0,
+      "enum": 100,
+      "menu": 17471,
+      "evidence": "cache",
+      "flower": 7849
+    },
+    {
+      "loc": 8556,
+      "varbit": 58,
+      "name": "farming_veg_varbit_7",
+      "family": 0,
+      "enum": 100,
+      "menu": 17471,
+      "evidence": "cache",
+      "flower": 7850
+    },
+    {
+      "loc": 8557,
+      "varbit": 59,
+      "name": "farming_veg_varbit_8",
+      "family": 0,
+      "enum": 100,
+      "menu": 17471,
+      "evidence": "cache",
+      "flower": 7850
+    },
+    {
+      "loc": 12230,
+      "varbit": 52218,
+      "name": "farming_herb_varbit_druid",
+      "family": 6,
+      "enum": 94,
+      "menu": 17472,
+      "evidence": "cache"
+    },
+    {
+      "loc": 19147,
+      "varbit": 136,
+      "name": "farming_tree_varbit_5",
+      "family": 1,
+      "enum": 99,
+      "menu": 17475,
+      "health": 98,
+      "evidence": "cache"
+    },
+    {
+      "loc": 21950,
+      "varbit": 9012,
+      "name": "farming_veg_varbit_9",
+      "family": 0,
+      "enum": 100,
+      "menu": 17471,
+      "evidence": "cache"
+    },
+    {
+      "loc": 28919,
+      "varbit": 140,
+      "name": "farming_fruit_tree_varbit_5",
+      "family": 4,
+      "enum": 93,
+      "menu": 17476,
+      "health": 92,
+      "evidence": "cache"
+    },
+    {
+      "loc": 93285,
+      "varbit": 24955,
+      "name": "farming_bush_varbit_5",
+      "family": 5,
+      "enum": 87,
+      "menu": 17470,
+      "health": 85,
+      "evidence": "cache"
+    },
+    {
+      "loc": 93287,
+      "varbit": 24961,
+      "name": "farming_herb_varbit_5",
+      "family": 6,
+      "enum": 94,
+      "menu": 17472,
+      "evidence": "cache"
+    },
+    {
+      "loc": 93288,
+      "varbit": 24963,
+      "name": "farming_tree_varbit_6",
+      "family": 1,
+      "enum": 99,
+      "menu": 17475,
+      "health": 98,
+      "evidence": "cache"
+    },
+    {
+      "loc": 94323,
+      "varbit": 25874,
+      "name": "farming_fruit_tree_varbit_6",
+      "family": 4,
+      "enum": 93,
+      "menu": 17476,
+      "health": 92,
+      "evidence": "cache"
+    },
+    {
+      "loc": 95074,
+      "varbit": 45333,
+      "name": "farming_elf_mushroom_patch_varbit",
+      "family": 8,
+      "enum": 96,
+      "menu": 17473,
+      "evidence": "cache"
+    },
+    {
+      "loc": 104327,
+      "varbit": 33382,
+      "name": "wildy_herbpatch",
+      "family": 6,
+      "enum": 94,
+      "menu": 17472,
+      "evidence": "cache"
+    },
+    {
+      "loc": 109546,
+      "varbit": 36907,
+      "name": "farming_cactus_patch_varbit_2",
+      "family": 10,
+      "enum": 88,
+      "menu": 17474,
+      "evidence": "cache"
+    },
+    {
+      "loc": 114470,
+      "varbit": 45321,
+      "name": "farming_cactus_patch_varbit_3",
+      "family": 10,
+      "enum": 88,
+      "menu": 17474,
+      "evidence": "cache"
+    },
+    {
+      "loc": 114572,
+      "varbit": 45329,
+      "name": "farming_spirit_tree_varbit_4",
+      "family": 12,
+      "enum": 97,
+      "menu": 17480,
+      "evidence": "cache"
+    },
+    {
+      "loc": 122609,
+      "varbit": 45633,
+      "name": "farming_cactus_patch_varbit_4",
+      "family": 10,
+      "enum": 88,
+      "menu": 17474,
+      "evidence": "cache"
+    },
+    {
+      "loc": 125581,
+      "varbit": 52984,
+      "name": "farming_tree_varbit_7",
+      "family": 1,
+      "enum": 99,
+      "menu": 17475,
+      "health": 98,
+      "evidence": "cache"
+    },
+    {
+      "loc": 127259,
+      "varbit": 53267,
+      "name": "farming_necro_hub_mushroom_patch_varbit",
+      "family": 8,
+      "enum": 96,
+      "menu": 17473,
+      "evidence": "cache"
+    },
+    {
+      "loc": 134120,
+      "varbit": 59904,
+      "name": "farming_flower_varbit_5",
+      "family": 3,
+      "enum": 91,
+      "menu": 17468,
+      "evidence": "cache"
+    },
+    {
+      "loc": 136763,
+      "varbit": 60628,
+      "name": "farming_flower_varbit_6",
+      "family": 3,
+      "enum": 91,
+      "menu": 17468,
+      "evidence": "cache"
+    },
+    {
+      "loc": 136764,
+      "varbit": 60621,
+      "name": "farming_fruit_tree_varbit_7",
+      "family": 4,
+      "enum": 93,
+      "menu": 17476,
+      "health": 92,
+      "evidence": "cache"
+    },
+    {
+      "loc": 136765,
+      "varbit": 60629,
+      "name": "farming_herb_varbit_9",
+      "family": 6,
+      "enum": 94,
+      "menu": 17472,
+      "evidence": "cache"
+    },
+    {
+      "loc": 136781,
+      "varbit": 60617,
+      "name": "farming_tree_varbit_8",
+      "family": 1,
+      "enum": 99,
+      "menu": 17475,
+      "health": 98,
+      "evidence": "cache"
+    },
+    {
+      "loc": 136786,
+      "varbit": 60625,
+      "name": "farming_veg_varbit_10",
+      "family": 0,
+      "enum": 100,
+      "menu": 17471,
+      "evidence": "cache",
+      "flower": 136763
+    },
+    {
+      "loc": 136787,
+      "varbit": 60626,
+      "name": "farming_veg_varbit_11",
+      "family": 0,
+      "enum": 100,
+      "menu": 17471,
+      "evidence": "cache",
+      "flower": 136763
+    },
+    {
+      "loc": 141112,
+      "varbit": 62014,
+      "name": "farming_belladonna_havenhythe_varbit",
+      "family": 9,
+      "enum": 84,
+      "menu": 17477,
+      "evidence": "cache"
+    },
+    {
+      "loc": 141143,
+      "varbit": 62017,
+      "name": "farming_mushroom_patch_havenhythe_varbit",
+      "family": 8,
+      "enum": 96,
+      "menu": 17473,
+      "evidence": "cache"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "about": "Stalls one can steal from; `seconds` until they are full again. `stalls` may have the number of the empty one too. By tools/fetch-wiki-thieving.ts.",
+ "licence": "RuneScape Wiki, CC BY-NC-SA 3.0 (https://runescape.wiki); kept apart from the code",
+ "evidence": {
+  "page": {
+   "revision": 952,
+   "source": "RuneScape Wiki, thieving and drop templates (Thieving revision 37237960), read 2026-12-12; `page` and `read` are each record's page and its revision",
+   "confidence": "DOCUMENTED"
+  }
+ },
+ "records": [
+  {"stalls":[66692,66693],"level":5,"xp":16,"seconds":1.2,"table":[{"item":2309,"least":1,"most":1,"weight":5,"of":20},{"item":1891,"least":1,"most":1,"weight":13,"of":20},{"item":1901,"least":1,"most":1,"weight":2,"of":20}],"page":"Bakery Stall","read":37266658,"evidence":"page"},
+  {"stalls":[34385,18],"level":75,"xp":160,"seconds":80.4,"table":[{"item":1623,"least":1,"most":1,"weight":105,"of":128},{"item":1621,"least":1,"most":1,"weight":17,"of":128},{"item":1619,"least":1,"most":1,"weight":5,"of":128},{"item":1617,"least":1,"most":1,"weight":1,"of":128}],"page":"Gem stall","read":37266677,"evidence":"page"},
+  {"stalls":[34383],"level":20,"xp":24,"seconds":3,"always":[{"item":950,"least":1,"most":1}],"page":"Silk stall","read":37266726,"evidence":"page"},
+  {"stalls":[4278],"level":35,"xp":36,"seconds":6.6,"always":[{"item":958,"least":1,"most":1}],"page":"Fur stall","read":37266729,"evidence":"page"},
+  {"stalls":[14011],"level":22,"xp":27,"seconds":6.6,"table":[{"item":1993,"least":1,"most":1,"weight":257,"of":1058},{"item":1987,"least":1,"most":1,"weight":372,"of":1058},{"item":1937,"least":1,"most":1,"weight":416,"of":1058},{"item":28253,"least":1,"most":1,"weight":6,"of":1058},{"item":28256,"least":1,"most":1,"weight":4,"of":1058},{"item":245,"least":1,"most":1,"weight":3,"of":1058}],"page":"Market stall","read":37266730,"evidence":"page"},
+  {"stalls":[4706,4708],"level":2,"xp":10,"seconds":1.2,"table":[{"item":1965,"least":1,"most":1,"weight":1,"of":5},{"item":1942,"least":1,"most":1,"weight":1,"of":3.5},{"item":1957,"least":1,"most":1,"weight":1,"of":5},{"item":1982,"least":1,"most":1,"weight":1,"of":5},{"item":1550,"least":1,"most":1,"weight":1,"of":10}],"page":"Veg stall","read":37209287,"evidence":"page"},
+  {"stalls":[4277,4705,4707],"level":42,"xp":42,"seconds":6.6,"table":[{"item":331,"least":1,"most":1,"weight":105,"of":140},{"item":359,"least":1,"most":1,"weight":30,"of":140},{"item":377,"least":1,"most":1,"weight":5,"of":140}],"page":"Fish stall","read":37209165,"evidence":"page"},
+  {"stalls":[34384],"level":5,"xp":16,"seconds":1.2,"table":[{"item":2309,"least":1,"most":1,"weight":5,"of":20},{"item":1891,"least":1,"most":1,"weight":13,"of":20}],"unknown":1,"page":"Baker's stall (Ardougne)","read":37266731,"evidence":"page"},
+  {"stalls":[34382],"level":50,"xp":54,"seconds":13.8,"table":[{"item":442,"least":1,"most":1,"weight":8,"of":10},{"item":44802,"least":1,"most":1,"weight":2,"of":10}],"page":"Silver stall","read":37266739,"evidence":"page"},
+  {"stalls":[66694,66695],"level":22,"xp":27,"seconds":6.6,"table":[{"item":1935,"least":1,"most":1,"weight":56,"of":140},{"item":1937,"least":1,"most":1,"weight":25,"of":140},{"item":1987,"least":1,"most":1,"weight":23,"of":140},{"item":1993,"least":1,"most":1,"weight":22,"of":140},{"item":7919,"least":1,"most":1,"weight":14,"of":140}],"page":"Wine Stall","read":37266854,"evidence":"page"},
+  {"stalls":[635],"level":5,"xp":16,"seconds":3,"always":[{"item":712,"least":1,"most":1}],"page":"Tea stall","read":37266884,"evidence":"page"},
+  {"stalls":[34386],"level":65,"xp":81.3,"seconds":28.2,"always":[{"item":2007,"least":1,"most":1}],"page":"Spice stall","read":37266910,"evidence":"page"},
+  {"stalls":[2793,2792],"level":15,"xp":6.4,"seconds":6.6,"always":[{"item":2379,"least":1,"most":1}],"page":"Counter (Gu'tanoth)","read":37267118,"evidence":"page"},
+  {"stalls":[6163],"level":5,"xp":16,"seconds":1.2,"table":[{"item":2309,"least":1,"most":1,"weight":5,"of":20},{"item":1891,"least":1,"most":1,"weight":13,"of":20}],"unknown":1,"page":"Bakery stall (Keldagrim)","read":37267182,"evidence":"page"},
+  {"stalls":[66698,66699],"level":27,"xp":10,"seconds":6.6,"table":[{"item":28262,"least":1,"most":1,"weight":12,"of":1000}],"unknown":18,"page":"Seed Stall","read":37323256,"evidence":"page"},
+  {"stalls":[107479],"level":20,"xp":24,"seconds":3,"always":[{"item":950,"least":1,"most":1}],"unknown":1,"page":"Silk stall (Menaphos)","read":37267707,"evidence":"page"},
+  {"stalls":[104420,104421],"level":42,"xp":42,"seconds":6.6,"table":[{"item":331,"least":1,"most":1,"weight":105,"of":140},{"item":359,"least":1,"most":1,"weight":30,"of":140},{"item":377,"least":1,"most":1,"weight":5,"of":140}],"page":"Fish Stall (Catherby)","read":37268310,"evidence":"page"},
+  {"stalls":[51654,51655],"level":5,"xp":16,"seconds":6.6,"always":[{"item":18651,"least":1,"most":1}],"page":"Crafting stall (From Tiny Acorns)","read":37269124,"evidence":"page"},
+  {"stalls":[66700,66701],"level":5,"xp":16,"seconds":6.6,"table":[{"item":1755,"least":1,"most":1,"weight":1,"of":3},{"item":1597,"least":1,"most":1,"weight":1,"of":3},{"item":1592,"least":1,"most":1,"weight":1,"of":3}],"page":"Crafting Stall (Lumbridge)","read":37269685,"evidence":"page"},
+  {"stalls":[4876],"level":5,"xp":16,"seconds":4.8,"table":[{"item":1931,"least":1,"most":1,"weight":9,"of":27},{"item":2347,"least":1,"most":1,"weight":9,"of":27},{"item":590,"least":1,"most":1,"weight":9,"of":27}],"page":"General Stall","read":37269690,"evidence":"page"},
+  {"stalls":[4875],"level":5,"xp":16,"seconds":4.8,"always":[{"item":1963,"least":1,"most":1}],"page":"Food Stall","read":37269691,"evidence":"page"},
+  {"stalls":[6164],"level":50,"xp":54,"seconds":13.8,"table":[{"item":442,"least":1,"most":1,"weight":8,"of":10},{"item":44802,"least":1,"most":1,"weight":2,"of":10}],"page":"Silver stall (Keldagrim)","read":37269700,"evidence":"page"},
+  {"stalls":[34387,20],"level":35,"xp":36,"seconds":6.6,"always":[{"item":958,"least":1,"most":1}],"page":"Fur stall (Ardougne)","read":37270370,"evidence":"page"},
+  {"stalls":[6162],"level":75,"xp":160,"seconds":80.4,"table":[{"item":1623,"least":1,"most":1,"weight":105,"of":128},{"item":1621,"least":1,"most":1,"weight":17,"of":128},{"item":1619,"least":1,"most":1,"weight":5,"of":128},{"item":1617,"least":1,"most":1,"weight":1,"of":128}],"page":"Gem stall (Keldagrim)","read":37271870,"evidence":"page"},
+  {"stalls":[134693,134694],"level":117,"xp":1323.8,"seconds":3.6,"table":[{"item":59954,"least":1,"most":1,"weight":1,"of":10000}],"page":"Darkmeyer magic stall","read":37273302,"evidence":"page"}
+ ]
+}

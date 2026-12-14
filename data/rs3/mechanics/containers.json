@@ -1,0 +1,22 @@
+{
+  "about": "What is left of a thing when what was in it is used up.",
+  "evidence": {
+    "recording": {
+      "revision": 952,
+      "source": "the recording of the tutorial at T336: a bucket of water and a pot of flour each leave the empty one in their own slot",
+      "confidence": "CAPTURE_VERIFIED",
+      "note": "Seen with the tutorial's own flour and water."
+    },
+    "same": {
+      "revision": 952,
+      "source": "the same for the cache's other vessels, by their names (archive 67)",
+      "confidence": "DERIVED"
+    }
+  },
+  "records": [
+    {"full":1929,"empty":1925,"evidence":"recording"},
+    {"full":1933,"empty":1931,"evidence":"recording"},
+    {"full":1937,"empty":1935,"evidence":"same"},
+    {"full":1921,"empty":1923,"evidence":"same"}
+  ]
+}

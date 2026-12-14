@@ -1,0 +1,24 @@
+{
+ "about": "The altars that stand in a place of their own: what opens the ruins, and the tiles where one arrives.",
+ "evidence": {
+  "placed": {
+   "revision": 952,
+   "source": "cache 20261212: locs and their places on the map, items by name; spec 10.2",
+   "confidence": "DERIVED",
+   "note": "the tiles `inside` (by the portal) and `outside` (south of the ruins) are the nearest free ones; the game's own are not known"
+  }
+ },
+ "records": [
+  {"rune":556,"name":"Air rune","altar":2478,"ruins":2452,"portal":2465,"talisman":1438,"tiara":5527,"staff":13630,"inside":{"x":2848,"y":4823,"plane":0},"outside":{"x":3127,"y":3403,"plane":0},"evidence":"placed"},
+  {"rune":558,"name":"Mind rune","altar":2479,"ruins":2453,"portal":2466,"talisman":1448,"tiara":5529,"staff":13631,"inside":{"x":2793,"y":4828,"plane":0},"outside":{"x":2982,"y":3512,"plane":0},"evidence":"placed"},
+  {"rune":555,"name":"Water rune","altar":2480,"ruins":2454,"portal":2467,"talisman":1444,"tiara":5531,"staff":13632,"inside":{"x":3498,"y":4833,"plane":0},"outside":{"x":3183,"y":3156,"plane":0},"evidence":"placed"},
+  {"rune":557,"name":"Earth rune","altar":2481,"ruins":2455,"portal":2468,"talisman":1440,"tiara":5535,"staff":13633,"inside":{"x":2658,"y":4826,"plane":0},"outside":{"x":3306,"y":3472,"plane":0},"evidence":"placed"},
+  {"rune":554,"name":"Fire rune","altar":2482,"ruins":2456,"portal":2469,"talisman":1442,"tiara":5537,"staff":13634,"inside":{"x":2604,"y":4829,"plane":0},"outside":{"x":3313,"y":3253,"plane":0},"evidence":"placed"},
+  {"rune":559,"name":"Body rune","altar":2483,"ruins":2457,"portal":2470,"talisman":1446,"tiara":5533,"staff":13635,"inside":{"x":2521,"y":4834,"plane":0},"outside":{"x":3053,"y":3443,"plane":0},"evidence":"placed"},
+  {"rune":564,"name":"Cosmic rune","altar":2484,"ruins":2458,"portal":2471,"talisman":1454,"tiara":5539,"staff":13636,"inside":{"x":2142,"y":4813,"plane":0},"outside":{"x":2408,"y":4375,"plane":0},"evidence":"placed"},
+  {"rune":562,"name":"Chaos rune","altar":2487,"ruins":2461,"portal":2474,"talisman":1452,"tiara":5543,"staff":13637,"inside":{"x":2281,"y":4837,"plane":0},"outside":{"x":3060,"y":3589,"plane":0},"evidence":"placed"},
+  {"rune":561,"name":"Nature rune","altar":2486,"ruins":2460,"portal":2473,"talisman":1462,"tiara":5541,"staff":13638,"inside":{"x":2400,"y":4835,"plane":0},"outside":{"x":2869,"y":3017,"plane":0},"evidence":"placed"},
+  {"rune":563,"name":"Law rune","altar":2485,"ruins":2459,"portal":2472,"talisman":1458,"tiara":5545,"staff":13639,"inside":{"x":2464,"y":4818,"plane":0},"outside":{"x":2858,"y":3379,"plane":0},"evidence":"placed"},
+  {"rune":560,"name":"Death rune","altar":2488,"ruins":2462,"portal":2475,"talisman":1456,"tiara":5547,"staff":13640,"inside":{"x":2208,"y":4830,"plane":0},"outside":{"x":1861,"y":4637,"plane":0},"evidence":"placed"}
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "about": "What a Slayer master gives to kill. `struct`: the task in the cache, with its category, name, advice and levels; `quest`: only after it; `weight` 0: no longer given.",
+ "licence": "RuneScape Wiki, CC BY-NC-SA 3.0 (https://runescape.wiki); kept apart from the code",
+ "evidence": {
+  "page": {
+   "revision": 952,
+   "source": "RuneScape Wiki \"Slayer assignment/Jacquelyn\" revision 36915477, as read by the owner's OpenRS notes on 2026-10-08; names, advice and levels come from the structs of cache 20261212",
+   "confidence": "DOCUMENTED"
+  },
+  "gone": {
+   "revision": 952,
+   "source": "cache 20261212 enum 6173: the eleven tasks of hers, without ghosts; RuneScape Wiki \"Module:Slayer assignments/Jacquelyn\" revision 37319497, since 2 December 2026",
+   "confidence": "DOCUMENTED",
+   "note": "Kept with the weight 0, so that nobody gets it and who had it before can finish it."
+  }
+ },
+ "records": [
+  {"name": "Goblins", "master": 27734, "struct": 50436, "least": 15, "most": 30, "weight": 15, "evidence": "page"},
+  {"name": "Skeletons", "master": 27734, "struct": 50437, "least": 15, "most": 25, "weight": 15, "quest": "The Blood Pact", "evidence": "page"},
+  {"name": "Bats", "master": 27734, "struct": 50438, "least": 15, "most": 30, "weight": 10, "quest": "The Blood Pact", "evidence": "page"},
+  {"name": "Zombies", "master": 27734, "struct": 50439, "least": 15, "most": 30, "weight": 15, "quest": "The Blood Pact", "evidence": "page"},
+  {"name": "Spiders", "master": 27734, "struct": 50440, "least": 15, "most": 25, "weight": 10, "evidence": "page"},
+  {"name": "Birds", "master": 27734, "struct": 50441, "least": 15, "most": 30, "weight": 10, "evidence": "page"},
+  {"name": "Frogs", "master": 27734, "struct": 50442, "least": 15, "most": 30, "weight": 10, "evidence": "page"},
+  {"name": "Cave slimes", "master": 27734, "struct": 50443, "least": 10, "most": 25, "weight": 10, "evidence": "page"},
+  {"name": "Cave bugs", "master": 27734, "struct": 50444, "least": 15, "most": 30, "weight": 10, "evidence": "page"},
+  {"name": "Cows", "master": 27734, "struct": 50445, "least": 15, "most": 30, "weight": 15, "evidence": "page"},
+  {"name": "Rats", "master": 27734, "struct": 50446, "least": 15, "most": 30, "weight": 10, "evidence": "page"},
+  {"name": "Ghosts", "master": 27734, "struct": 50718, "combat": 20, "least": 15, "most": 25, "weight": 0, "evidence": "gone"}
+ ]
+}

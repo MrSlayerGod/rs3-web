@@ -1,0 +1,59 @@
+{
+  "about": "What the abilities of a beginner do, by the config struct of each. `hits`: the least and the most of every hit, in percent of ability damage; `twoWeapons` and `bloodlusted` instead of them with a weapon in each hand, and with 4 stacks of Bloodlust. `first`: ticks until the first hit lands, when it is not the style's own. `self`: the graphic on who uses it, when its animation does not name one. `flights`: how what is shot for each hit flies (20 ms, heights above the ground), when not as the style's basic attack; what lights up on the target does so at `end` and `toHeight`. `lands`: the slot of that graphic and when it lights up (20 ms), when it is not on a flight's end. Costs, cooldowns, levels and what a channelled one lasts are in the struct (packages/rs3-server/src/combat/abilities.ts).",
+  "evidence": {
+    "basic": {
+      "revision": 952,
+      "source": "recording T687-T738 and T930: what a basic attack does in percent, when it lands, and its 90 of 1000 adrenaline; client script 3111 has no text for it",
+      "confidence": "CAPTURE_VERIFIED"
+    },
+    "necromancy basic": {
+      "revision": 952,
+      "source": "recording of 14 December 2026, T1879 to T1937: 18 hits of ability damage 102 and 106 that did not kill, 92 to 114 and three critical ones; all 20 land a tick after the swing, with graphic 7854 on the target in slot 2 after 30",
+      "confidence": "CAPTURE_VERIFIED",
+      "note": "From the next tile and from up to 6 tiles away (T1879, T1882, T1909, T1912). Farther was not seen."
+    },
+    "magic in a fight": {
+      "revision": 952,
+      "source": "recording of 14 December 2026, T262 to T625: 18 casts of Wild Magic, 10 of Dragon Breath, 6 of Sonic Wave, the flights, times and heights of each the same; that of 10:51 has the same flights of Wild Magic and Sonic Wave at some 200 targets more, but for the height where they end",
+      "confidence": "CAPTURE_VERIFIED",
+      "note": "Only the slot of what lights up on the target changes, with what else does so in that tick: see ON_TARGET in attack.ts. At goblins every spell ends 78 lower and at demons 62 higher (recording of 10:51): not here yet."
+    },
+    "tooltip": {
+      "revision": 952,
+      "source": "client script 3111, which writes the ability's description, and the script it calls for this one",
+      "confidence": "DOCUMENTED"
+    },
+    "one hit": {
+      "revision": 952,
+      "source": "client script 3111",
+      "confidence": "UNRESOLVED",
+      "note": "The script also hits others in a cone (Adaptive Strike with a two-handed weapon 8, Dragon Breath 4). How wide the cone is, is not known, so only the target is hit here."
+    },
+    "landing": {
+      "revision": 952,
+      "source": "wiki \"Overpower\" revision 37282010 (3 ticks), \"Assault\" revision 37282004 (the first after 1, then every 2), \"Snipe\" revision 37287029 (3)",
+      "confidence": "DOCUMENTED"
+    }
+  },
+  "records": [
+    {"ability": 49531, "name": "Basic Attack (melee)", "hits": [[110, 130]], "bloodlust": 1, "evidence": "basic"},
+    {"ability": 52795, "name": "Basic Attack (ranged)", "hits": [[90, 110]], "evidence": "basic"},
+    {"ability": 52777, "name": "Basic Attack (magic)", "hits": [[90, 110]], "evidence": "basic"},
+    {"ability": 48293, "name": "Basic Attack (necromancy)", "hits": [[90, 110]], "first": 1, "lands": {"slot": 2, "delay": 30}, "evidence": "necromancy basic"},
+    {"ability": 14679, "name": "Adaptive Strike", "hits": [[120, 140]], "twoWeapons": [[60, 75], [60, 75]], "bloodlust": 1, "evidence": {"hits": "one hit", "rest": "tooltip"}},
+    {"ability": 14704, "name": "Assault", "hits": [[130, 150], [130, 150], [130, 150], [130, 150]], "first": 1, "bloodlusted": [[170, 190], [170, 190], [170, 190], [170, 190]], "evidence": {"first": "landing", "rest": "tooltip"}},
+    {"ability": 14686, "name": "Overpower", "hits": [[520, 570]], "first": 3, "evidence": {"first": "landing", "rest": "tooltip"}},
+    {"ability": 52781, "name": "Rend", "hits": [[135, 165]], "bloodlust": 2, "evidence": "tooltip"},
+    {"ability": 14701, "name": "Fury", "hits": [[110, 130]], "bloodlust": 1, "evidence": "tooltip"},
+    {"ability": 14669, "name": "Snap Shot", "hits": [[135, 155], [135, 155]], "evidence": "tooltip"},
+    {"ability": 14666, "name": "Snipe", "hits": [[300, 360]], "first": 3, "evidence": {"first": "landing", "rest": "tooltip"}},
+    {"ability": 14663, "name": "Piercing Shot", "hits": [[45, 55], [45, 55]], "evidence": "tooltip"},
+    {"ability": 14674, "name": "Deadshot", "hits": [[105, 125], [105, 125], [105, 125], [105, 125]], "evidence": "tooltip"},
+    {"ability": 14733, "name": "Wild Magic", "hits": [[125, 155], [125, 155]], "critical": {"chance": 10, "damage": 20}, "flights": [{"start": 35, "end": 55, "fromHeight": 144, "toHeight": 124, "progress": 100}, {"start": 45, "end": 65, "fromHeight": 152, "toHeight": 132, "progress": 100}], "evidence": {"flights": "magic in a fight", "rest": "tooltip"}},
+    {"ability": 19342, "name": "Sonic Wave", "hits": [[90, 110]], "flights": [{"start": 40, "end": 60, "fromHeight": 100, "toHeight": 128, "progress": 150}], "evidence": {"flights": "magic in a fight", "rest": "tooltip"}},
+    {"ability": 14736, "name": "Omnipower", "hits": [[420, 500]], "evidence": "tooltip"},
+    {"ability": 14730, "name": "Dragon Breath", "hits": [[110, 130]], "first": 1, "self": 3561, "evidence": {"hits": "one hit", "first": "magic in a fight", "self": "magic in a fight", "rest": "tooltip"}},
+    {"ability": 48296, "name": "Touch of Death", "hits": [[90, 110]], "necrosis": 4, "evidence": "tooltip"},
+    {"ability": 48297, "name": "Finger of Death", "hits": [[270, 330]], "evidence": "tooltip"}
+  ]
+}

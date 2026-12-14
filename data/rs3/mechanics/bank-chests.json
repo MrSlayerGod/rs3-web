@@ -1,0 +1,9 @@
+{
+  "about": "Bank chests whose option is called Use: the locs named bank chest, box or booth that have it. Booths and counters say Bank and need no list.",
+  "evidence": {
+    "cache": {"revision": 952, "source": "cache 20261212: locs by name and option; most also have Collect and Load Last Preset from", "confidence": "DERIVED"}
+  },
+  "records": [
+    {"name": "bank chest", "locs": [3045, 4483, 8981, 12985, 20607, 21301, 42192, 43807, 57437, 62691, 79036, 81756, 81757, 81758, 81759, 83634, 83954, 85341, 85342, 86741, 88757, 88835, 89398, 90271, 90978, 90979, 92225, 92692, 92693, 95194, 96537, 96775, 96801, 97884, 100198, 100955, 101084, 102510, 104002, 104435, 106235, 106679, 107491, 107493, 107495, 107734, 107735, 107736, 112369, 114022, 114750, 115427, 118606, 123725, 124914, 125115, 127271, 129031, 129756, 131378, 133358, 134034, 134035, 134036, 134037, 134038, 134039, 134040, 134041, 136464], "evidence": "cache"}
+  ]
+}

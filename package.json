@@ -1,0 +1,36 @@
+{
+  "name": "rs3-web",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "home": "node scripts/start.mjs --home",
+    "client:build": "node scripts/build-client.mjs",
+    "cache": "node scripts/cache.mjs",
+    "cache:serve": "node cache-service/src/server.ts",
+    "test": "node --test \"cache-service/test/*.test.ts\" \"packages/*/test/*.test.ts\"",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.tests.json"
+  },
+  "dependencies": {
+    "seek-bzip": "^2.0.0",
+    "ws": "^8.23.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/three": "^0.186.0",
+    "@types/ws": "^8.18.2",
+    "esbuild": "^0.28.1",
+    "three": "^0.186.0",
+    "typescript": "^5.9.3"
+  },
+  "description": "RuneScape 3 in the browser: our own client and server for build 952",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/matthias-hoste/rs3-web.git"
+  },
+  "license": "MIT"
+}

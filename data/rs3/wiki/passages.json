@@ -1,0 +1,1450 @@
+{
+  "about": "Verified exceptions to geometric climbing. `aliases` are the open forms of a cover that is closed on the map; content/covers.ts opens only covers that have a row here. One-way escapes have no invented reverse. Exact options are checked at runtime.",
+  "licence": "CC BY-NC-SA 3.0",
+  "evidence": {
+    "map": {
+      "revision": 952,
+      "source": "Cache pin 20261212: placements, opposite options and collision; independently checked by tools/check-passages.ts. Non-legacy ValthyronRS3/952 navigation rows supplied leads only.",
+      "confidence": "DERIVED"
+    },
+    "Draynor Manor": {
+      "revision": 952,
+      "source": "wiki Draynor Manor, revision 37284006; https://runescape.wiki/w/Draynor%20Manor?oldid=37284006; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "Stronghold of Security": {
+      "revision": 952,
+      "source": "wiki Stronghold of Security, revision 37279705; https://runescape.wiki/w/Stronghold%20of%20Security?oldid=37279705; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "Varrock Sewers": {
+      "revision": 952,
+      "source": "wiki Varrock Sewers, revision 37149521; https://runescape.wiki/w/Varrock%20Sewers?oldid=37149521; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "Edgeville Dungeon": {
+      "revision": 952,
+      "source": "wiki Edgeville Dungeon, revision 37124838; https://runescape.wiki/w/Edgeville%20Dungeon?oldid=37124838; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "Draynor Sewers": {
+      "revision": 952,
+      "source": "wiki Draynor Sewers, revision 37110185; https://runescape.wiki/w/Draynor%20Sewers?oldid=37110185; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "Bone Chain": {
+      "revision": 952,
+      "source": "wiki Bone Chain, revision 37269536; https://runescape.wiki/w/Bone%20Chain?oldid=37269536; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "King Black Dragon's Lair": {
+      "revision": 952,
+      "source": "wiki King Black Dragon's Lair, revision 37162638; https://runescape.wiki/w/King%20Black%20Dragon's%20Lair?oldid=37162638; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "Brimhaven Agility Arena": {
+      "revision": 952,
+      "source": "wiki Brimhaven Agility Arena, revision 37283427; https://runescape.wiki/w/Brimhaven%20Agility%20Arena?oldid=37283427; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "strongholdRope": {
+      "revision": 952,
+      "source": "DERIVED from wiki Stronghold of Security, revision 37279705: its exits lead back towards the surface, but it names neither this rope nor where it ends; both objects are on cache pin 20261212",
+      "confidence": "DERIVED",
+      "note": "UNRESOLVED until recorded: the page also has an escape from the last chamber to the start of the same floor."
+    },
+    "Manhole": {
+      "revision": 952,
+      "source": "wiki Manhole, revision 37267074; https://runescape.wiki/w/Manhole?oldid=37267074; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "Trapdoor (Betty's Magic Emporium)": {
+      "revision": 952,
+      "source": "wiki Trapdoor (Betty's Magic Emporium), revision 37270222; https://runescape.wiki/w/Trapdoor%20%28Betty%27s%20Magic%20Emporium%29?oldid=37270222; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "Trapdoor (Hetty's house)": {
+      "revision": 952,
+      "source": "wiki Trapdoor (Hetty's house), revision 37270223; https://runescape.wiki/w/Trapdoor%20%28Hetty%27s%20house%29?oldid=37270223; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "Trapdoor (Ectofuntus)": {
+      "revision": 952,
+      "source": "wiki Trapdoor (Ectofuntus), revision 37270198; https://runescape.wiki/w/Trapdoor%20%28Ectofuntus%29?oldid=37270198; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "Trapdoor (The Green Ghost)": {
+      "revision": 952,
+      "source": "wiki Trapdoor (The Green Ghost), revision 37270200; https://runescape.wiki/w/Trapdoor%20%28The%20Green%20Ghost%29?oldid=37270200; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "Trapdoor (Piscatoris summoning cave)": {
+      "revision": 952,
+      "source": "wiki Trapdoor (Piscatoris summoning cave), revision 37270217; https://runescape.wiki/w/Trapdoor%20%28Piscatoris%20summoning%20cave%29?oldid=37270217; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "Trapdoor (Champions' Arena)": {
+      "revision": 952,
+      "source": "wiki Trapdoor (Champions' Arena), revision 37270202; https://runescape.wiki/w/Trapdoor%20%28Champions%27%20Arena%29?oldid=37270202; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "Trapdoor (Rogues' Den)": {
+      "revision": 952,
+      "source": "wiki Trapdoor (Rogues' Den), revision 37269648; https://runescape.wiki/w/Trapdoor%20%28Rogues%27%20Den%29?oldid=37269648; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    },
+    "Ladder (Ice Queen's lair)": {
+      "revision": 952,
+      "source": "wiki Ladder (Ice Queen's lair), revision 37273367; https://runescape.wiki/w/Ladder%20%28Ice%20Queen%27s%20lair%29?oldid=37273367; exact endpoints checked on cache pin 20261212",
+      "confidence": "DOCUMENTED"
+    }
+  },
+  "records": [
+    {
+      "place": "Draynor Manor oil-can basement",
+      "from": {
+        "id": 133,
+        "x": 3092,
+        "y": 3362,
+        "plane": 0
+      },
+      "to": {
+        "id": 32015,
+        "x": 3117,
+        "y": 9754,
+        "plane": 0
+      },
+      "evidence": "Draynor Manor",
+      "option": "Climb-down"
+    },
+    {
+      "place": "Draynor Manor oil-can basement",
+      "from": {
+        "id": 32015,
+        "x": 3117,
+        "y": 9754,
+        "plane": 0
+      },
+      "to": {
+        "id": 133,
+        "x": 3092,
+        "y": 3362,
+        "plane": 0
+      },
+      "evidence": "Draynor Manor",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Draynor Manor coffin basement",
+      "from": {
+        "id": 47643,
+        "x": 3115,
+        "y": 3356,
+        "plane": 0
+      },
+      "to": {
+        "id": 164,
+        "x": 3080,
+        "y": 9772,
+        "plane": 0
+      },
+      "evidence": "Draynor Manor",
+      "option": "Walk-down"
+    },
+    {
+      "place": "Draynor Manor coffin basement",
+      "from": {
+        "id": 164,
+        "x": 3080,
+        "y": 9772,
+        "plane": 0
+      },
+      "to": {
+        "id": 47643,
+        "x": 3115,
+        "y": 3356,
+        "plane": 0
+      },
+      "evidence": "Draynor Manor",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Lava Maze eastern dungeon",
+      "from": {
+        "id": 1765,
+        "x": 3017,
+        "y": 3849,
+        "plane": 0
+      },
+      "to": {
+        "id": 32015,
+        "x": 3069,
+        "y": 10256,
+        "plane": 0
+      },
+      "evidence": "King Black Dragon's Lair",
+      "note": "Independently sourced from wiki, not the excluded legacy row. Lava Maze Dungeon explains the reversed east/west connections.",
+      "option": "Climb down"
+    },
+    {
+      "place": "Lava Maze eastern dungeon",
+      "from": {
+        "id": 32015,
+        "x": 3069,
+        "y": 10256,
+        "plane": 0
+      },
+      "to": {
+        "id": 1765,
+        "x": 3017,
+        "y": 3849,
+        "plane": 0
+      },
+      "evidence": "King Black Dragon's Lair",
+      "note": "Independently sourced from wiki, not the excluded legacy row. Lava Maze Dungeon explains the reversed east/west connections.",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Brimhaven Agility Arena",
+      "from": {
+        "id": 3617,
+        "x": 2809,
+        "y": 3194,
+        "plane": 0
+      },
+      "to": {
+        "id": 3618,
+        "x": 2805,
+        "y": 9590,
+        "plane": 3
+      },
+      "evidence": "Brimhaven Agility Arena",
+      "note": "Wiki Brimhaven Agility Arena revision 37283427 documents admission through Cap’n Izzy; admission is outside the climbing fallback.",
+      "option": "Climb-Down"
+    },
+    {
+      "place": "Brimhaven Agility Arena",
+      "from": {
+        "id": 3618,
+        "x": 2805,
+        "y": 9590,
+        "plane": 3
+      },
+      "to": {
+        "id": 3617,
+        "x": 2809,
+        "y": 3194,
+        "plane": 0
+      },
+      "evidence": "Brimhaven Agility Arena",
+      "note": "Wiki Brimhaven Agility Arena revision 37283427 documents admission through Cap’n Izzy; admission is outside the climbing fallback.",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Varrock Sewers",
+      "from": {
+        "id": 881,
+        "x": 3237,
+        "y": 3458,
+        "plane": 0,
+        "aliases": [
+          882
+        ]
+      },
+      "to": {
+        "id": 128335,
+        "x": 3237,
+        "y": 9866,
+        "plane": 0
+      },
+      "evidence": "Varrock Sewers",
+      "option": "Climb down"
+    },
+    {
+      "place": "Varrock Sewers",
+      "from": {
+        "id": 128335,
+        "x": 3237,
+        "y": 9866,
+        "plane": 0
+      },
+      "to": {
+        "id": 881,
+        "x": 3237,
+        "y": 3458,
+        "plane": 0,
+        "aliases": [
+          882
+        ]
+      },
+      "evidence": "Varrock Sewers",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Edgeville Dungeon",
+      "from": {
+        "id": 26933,
+        "x": 3097,
+        "y": 3468,
+        "plane": 0,
+        "aliases": [
+          26934
+        ]
+      },
+      "to": {
+        "id": 29355,
+        "x": 3097,
+        "y": 9868,
+        "plane": 0
+      },
+      "evidence": "Edgeville Dungeon",
+      "option": "Climb-down"
+    },
+    {
+      "place": "Edgeville Dungeon",
+      "from": {
+        "id": 29355,
+        "x": 3097,
+        "y": 9868,
+        "plane": 0
+      },
+      "to": {
+        "id": 26933,
+        "x": 3097,
+        "y": 3468,
+        "plane": 0,
+        "aliases": [
+          26934
+        ]
+      },
+      "evidence": "Edgeville Dungeon",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Draynor Sewers jail entrance",
+      "from": {
+        "id": 6434,
+        "x": 3118,
+        "y": 3244,
+        "plane": 0,
+        "aliases": [
+          6435
+        ]
+      },
+      "to": {
+        "id": 26518,
+        "x": 3118,
+        "y": 9643,
+        "plane": 0
+      },
+      "evidence": "Draynor Sewers",
+      "option": "Climb-down"
+    },
+    {
+      "place": "Draynor Sewers jail entrance",
+      "from": {
+        "id": 26518,
+        "x": 3118,
+        "y": 9643,
+        "plane": 0
+      },
+      "to": {
+        "id": 6434,
+        "x": 3118,
+        "y": 3244,
+        "plane": 0,
+        "aliases": [
+          6435
+        ]
+      },
+      "evidence": "Draynor Sewers",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Draynor Sewers village entrance",
+      "from": {
+        "id": 6434,
+        "x": 3084,
+        "y": 3272,
+        "plane": 0,
+        "aliases": [
+          6435
+        ]
+      },
+      "to": {
+        "id": 32015,
+        "x": 3084,
+        "y": 9672,
+        "plane": 0
+      },
+      "evidence": "Draynor Sewers",
+      "option": "Climb-down"
+    },
+    {
+      "place": "Draynor Sewers village entrance",
+      "from": {
+        "id": 32015,
+        "x": 3084,
+        "y": 9672,
+        "plane": 0
+      },
+      "to": {
+        "id": 6434,
+        "x": 3084,
+        "y": 3272,
+        "plane": 0,
+        "aliases": [
+          6435
+        ]
+      },
+      "evidence": "Draynor Sewers",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Stronghold of Security surface",
+      "from": {
+        "id": 16154,
+        "x": 3081,
+        "y": 3420,
+        "plane": 0
+      },
+      "to": {
+        "id": 16148,
+        "x": 1859,
+        "y": 5244,
+        "plane": 0
+      },
+      "evidence": "Stronghold of Security",
+      "option": "Climb-down"
+    },
+    {
+      "place": "Stronghold of Security surface",
+      "from": {
+        "id": 16148,
+        "x": 1859,
+        "y": 5244,
+        "plane": 0
+      },
+      "to": {
+        "id": 16154,
+        "x": 3081,
+        "y": 3420,
+        "plane": 0
+      },
+      "evidence": "Stronghold of Security",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Stronghold of Security floor 1–2",
+      "from": {
+        "id": 16149,
+        "x": 1902,
+        "y": 5222,
+        "plane": 0
+      },
+      "to": {
+        "id": 16080,
+        "x": 2042,
+        "y": 5246,
+        "plane": 0
+      },
+      "evidence": "Stronghold of Security",
+      "option": "Climb-down"
+    },
+    {
+      "place": "Stronghold of Security floor 1–2",
+      "from": {
+        "id": 16080,
+        "x": 2042,
+        "y": 5246,
+        "plane": 0
+      },
+      "to": {
+        "id": 16149,
+        "x": 1902,
+        "y": 5222,
+        "plane": 0
+      },
+      "evidence": "Stronghold of Security",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Stronghold of Security floor 2–3",
+      "from": {
+        "id": 16081,
+        "x": 2026,
+        "y": 5218,
+        "plane": 0
+      },
+      "to": {
+        "id": 16114,
+        "x": 2123,
+        "y": 5251,
+        "plane": 0
+      },
+      "evidence": "Stronghold of Security",
+      "option": "Climb-down"
+    },
+    {
+      "place": "Stronghold of Security floor 2–3",
+      "from": {
+        "id": 16114,
+        "x": 2123,
+        "y": 5251,
+        "plane": 0
+      },
+      "to": {
+        "id": 16081,
+        "x": 2026,
+        "y": 5218,
+        "plane": 0
+      },
+      "evidence": "Stronghold of Security",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Stronghold of Security floor 3–4",
+      "from": {
+        "id": 16115,
+        "x": 2148,
+        "y": 5284,
+        "plane": 0
+      },
+      "to": {
+        "id": 16049,
+        "x": 2358,
+        "y": 5216,
+        "plane": 0
+      },
+      "evidence": "Stronghold of Security",
+      "option": "Climb-down"
+    },
+    {
+      "place": "Stronghold of Security floor 3–4",
+      "from": {
+        "id": 16049,
+        "x": 2358,
+        "y": 5216,
+        "plane": 0
+      },
+      "to": {
+        "id": 16115,
+        "x": 2148,
+        "y": 5284,
+        "plane": 0
+      },
+      "evidence": "Stronghold of Security",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Stronghold first-floor exit",
+      "from": {
+        "id": 16148,
+        "x": 1913,
+        "y": 5226,
+        "plane": 0
+      },
+      "to": {
+        "id": 16154,
+        "x": 3081,
+        "y": 3420,
+        "plane": 0
+      },
+      "evidence": "Stronghold of Security",
+      "oneWay": true,
+      "note": "Documented escape, not a reversible pair; never synthesize an inverse entrance.",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Stronghold second-floor escape",
+      "from": {
+        "id": 16078,
+        "x": 2017,
+        "y": 5210,
+        "plane": 0
+      },
+      "to": {
+        "id": 16149,
+        "x": 1902,
+        "y": 5222,
+        "plane": 0
+      },
+      "evidence": "strongholdRope",
+      "oneWay": true,
+      "note": "One way. The end of the floor above is our reading, not a documented destination.",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Stronghold bone-chain west escape",
+      "from": {
+        "id": 16048,
+        "x": 2309,
+        "y": 5240,
+        "plane": 0
+      },
+      "to": {
+        "id": 16154,
+        "x": 3081,
+        "y": 3420,
+        "plane": 0
+      },
+      "evidence": "Bone Chain",
+      "oneWay": true,
+      "note": "Documented escape, not a reversible pair; never synthesize an inverse entrance.",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Stronghold bone-chain east escape",
+      "from": {
+        "id": 16048,
+        "x": 2350,
+        "y": 5215,
+        "plane": 0
+      },
+      "to": {
+        "id": 16154,
+        "x": 3081,
+        "y": 3420,
+        "plane": 0
+      },
+      "evidence": "Bone Chain",
+      "oneWay": true,
+      "note": "Documented escape, not a reversible pair; never synthesize an inverse entrance.",
+      "option": "Climb-up"
+    },
+    {
+      "place": "Al Kharid palace",
+      "from": {
+        "id": 76538,
+        "x": 3299,
+        "y": 3155,
+        "plane": 0
+      },
+      "to": {
+        "id": 76537,
+        "x": 3300,
+        "y": 3160,
+        "plane": 1
+      },
+      "option": "Climb-up",
+      "evidence": "map",
+      "note": "Non-legacy ValthyronRS3/952 lead; unique reciprocal candidate, both objects/options/approaches independently checked on cache pin 20261212."
+    },
+    {
+      "place": "Al Kharid palace",
+      "from": {
+        "id": 76537,
+        "x": 3300,
+        "y": 3160,
+        "plane": 1
+      },
+      "to": {
+        "id": 76538,
+        "x": 3299,
+        "y": 3155,
+        "plane": 0
+      },
+      "option": "Climb-down",
+      "evidence": "map",
+      "note": "Non-legacy ValthyronRS3/952 lead; unique reciprocal candidate, both objects/options/approaches independently checked on cache pin 20261212."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104424,
+        "x": 2823,
+        "y": 9913,
+        "plane": 0
+      },
+      "to": {
+        "id": 104425,
+        "x": 2821,
+        "y": 3513,
+        "plane": 2
+      },
+      "option": "Climb up",
+      "evidence": "Ladder (Ice Queen's lair)",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104425,
+        "x": 2821,
+        "y": 3513,
+        "plane": 2
+      },
+      "to": {
+        "id": 104424,
+        "x": 2823,
+        "y": 9913,
+        "plane": 0
+      },
+      "option": "Climb down",
+      "evidence": "Ladder (Ice Queen's lair)",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Map square 47,61: Staircase",
+      "from": {
+        "id": 65349,
+        "x": 3044,
+        "y": 3923,
+        "plane": 0
+      },
+      "to": {
+        "id": 104453,
+        "x": 3043,
+        "y": 10328,
+        "plane": 0
+      },
+      "option": "Climb-down",
+      "evidence": "map",
+      "note": "Non-legacy ValthyronRS3/952 lead; unique reciprocal candidate, both objects/options/approaches independently checked on cache pin 20261212."
+    },
+    {
+      "place": "Map square 47,61: Staircase",
+      "from": {
+        "id": 104453,
+        "x": 3043,
+        "y": 10328,
+        "plane": 0
+      },
+      "to": {
+        "id": 65349,
+        "x": 3044,
+        "y": 3923,
+        "plane": 0
+      },
+      "option": "Climb-up",
+      "evidence": "map",
+      "note": "Non-legacy ValthyronRS3/952 lead; unique reciprocal candidate, both objects/options/approaches independently checked on cache pin 20261212."
+    },
+    {
+      "place": "Map square 56,51: Staircase",
+      "from": {
+        "id": 18049,
+        "x": 3643,
+        "y": 3304,
+        "plane": 0
+      },
+      "to": {
+        "id": 18050,
+        "x": 3637,
+        "y": 9696,
+        "plane": 0
+      },
+      "option": "Climb-down",
+      "evidence": "map",
+      "note": "Non-legacy ValthyronRS3/952 lead; unique reciprocal candidate, both objects/options/approaches independently checked on cache pin 20261212."
+    },
+    {
+      "place": "Map square 56,51: Staircase",
+      "from": {
+        "id": 18050,
+        "x": 3637,
+        "y": 9696,
+        "plane": 0
+      },
+      "to": {
+        "id": 18049,
+        "x": 3643,
+        "y": 3304,
+        "plane": 0
+      },
+      "option": "Climb-up",
+      "evidence": "map",
+      "note": "Non-legacy ValthyronRS3/952 lead; unique reciprocal candidate, both objects/options/approaches independently checked on cache pin 20261212."
+    },
+    {
+      "place": "Map square 41,149: Stairs",
+      "from": {
+        "id": 77509,
+        "x": 2644,
+        "y": 9593,
+        "plane": 2
+      },
+      "to": {
+        "id": 77508,
+        "x": 2648,
+        "y": 9592,
+        "plane": 0
+      },
+      "option": "Walk-down",
+      "evidence": "map",
+      "note": "Non-legacy ValthyronRS3/952 lead; unique reciprocal candidate, both objects/options/approaches independently checked on cache pin 20261212."
+    },
+    {
+      "place": "Map square 41,149: Stairs",
+      "from": {
+        "id": 77508,
+        "x": 2648,
+        "y": 9592,
+        "plane": 0
+      },
+      "to": {
+        "id": 77509,
+        "x": 2644,
+        "y": 9593,
+        "plane": 2
+      },
+      "option": "Walk-up",
+      "evidence": "map",
+      "note": "Non-legacy ValthyronRS3/952 lead; unique reciprocal candidate, both objects/options/approaches independently checked on cache pin 20261212."
+    },
+    {
+      "place": "Map square 50,53: Stairs",
+      "from": {
+        "id": 24428,
+        "x": 3255,
+        "y": 3451,
+        "plane": 0
+      },
+      "to": {
+        "id": 24427,
+        "x": 1758,
+        "y": 4959,
+        "plane": 0
+      },
+      "option": "Walk-down",
+      "evidence": "map",
+      "note": "Non-legacy ValthyronRS3/952 lead; unique reciprocal candidate, both objects/options/approaches independently checked on cache pin 20261212."
+    },
+    {
+      "place": "Map square 50,53: Stairs",
+      "from": {
+        "id": 24427,
+        "x": 1758,
+        "y": 4959,
+        "plane": 0
+      },
+      "to": {
+        "id": 24428,
+        "x": 3255,
+        "y": 3451,
+        "plane": 0
+      },
+      "option": "Walk-up",
+      "evidence": "map",
+      "note": "Non-legacy ValthyronRS3/952 lead; unique reciprocal candidate, both objects/options/approaches independently checked on cache pin 20261212."
+    },
+    {
+      "place": "East Ardougne sewer",
+      "from": {
+        "id": 881,
+        "x": 2632,
+        "y": 3294,
+        "plane": 0,
+        "aliases": [
+          882
+        ]
+      },
+      "to": {
+        "id": 32015,
+        "x": 2632,
+        "y": 9694,
+        "plane": 0
+      },
+      "evidence": "Manhole",
+      "option": "Climb down",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (di2_ladder_base) and checked on the map."
+    },
+    {
+      "place": "East Ardougne sewer",
+      "from": {
+        "id": 32015,
+        "x": 2632,
+        "y": 9694,
+        "plane": 0
+      },
+      "to": {
+        "id": 881,
+        "x": 2632,
+        "y": 3294,
+        "plane": 0,
+        "aliases": [
+          882
+        ]
+      },
+      "evidence": "Manhole",
+      "option": "Climb-up",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (di2_ladder_base) and checked on the map."
+    },
+    {
+      "place": "Betty's basement, Port Sarim",
+      "from": {
+        "id": 39442,
+        "x": 3015,
+        "y": 3257,
+        "plane": 0,
+        "aliases": [
+          39275
+        ]
+      },
+      "to": {
+        "id": 39273,
+        "x": 3220,
+        "y": 4522,
+        "plane": 0
+      },
+      "evidence": "Trapdoor (Betty's Magic Emporium)",
+      "option": "Climb-down",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (swept_bettys_basement_ladder) and checked on the map."
+    },
+    {
+      "place": "Betty's basement, Port Sarim",
+      "from": {
+        "id": 39273,
+        "x": 3220,
+        "y": 4522,
+        "plane": 0
+      },
+      "to": {
+        "id": 39442,
+        "x": 3015,
+        "y": 3257,
+        "plane": 0,
+        "aliases": [
+          39275
+        ]
+      },
+      "evidence": "Trapdoor (Betty's Magic Emporium)",
+      "option": "Climb-up",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (swept_bettys_basement_ladder) and checked on the map."
+    },
+    {
+      "place": "Hetty's basement, Rimmington",
+      "from": {
+        "id": 39444,
+        "x": 2968,
+        "y": 3201,
+        "plane": 0,
+        "aliases": [
+          39331
+        ]
+      },
+      "to": {
+        "id": 39329,
+        "x": 3165,
+        "y": 4514,
+        "plane": 0
+      },
+      "evidence": "Trapdoor (Hetty's house)",
+      "option": "Climb-down",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (swept_hettys_puzzle_ladder) and checked on the map."
+    },
+    {
+      "place": "Hetty's basement, Rimmington",
+      "from": {
+        "id": 39329,
+        "x": 3165,
+        "y": 4514,
+        "plane": 0
+      },
+      "to": {
+        "id": 39444,
+        "x": 2968,
+        "y": 3201,
+        "plane": 0,
+        "aliases": [
+          39331
+        ]
+      },
+      "evidence": "Trapdoor (Hetty's house)",
+      "option": "Climb-up",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (swept_hettys_puzzle_ladder) and checked on the map."
+    },
+    {
+      "place": "Ectofuntus basement",
+      "from": {
+        "id": 5267,
+        "x": 3653,
+        "y": 3519,
+        "plane": 0,
+        "aliases": [
+          5268
+        ]
+      },
+      "to": {
+        "id": 5264,
+        "x": 3668,
+        "y": 9888,
+        "plane": 3
+      },
+      "evidence": "Trapdoor (Ectofuntus)",
+      "option": "Climb-down",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (ahoy_ladder_from_cellar) and checked on the map."
+    },
+    {
+      "place": "Ectofuntus basement",
+      "from": {
+        "id": 5264,
+        "x": 3668,
+        "y": 9888,
+        "plane": 3
+      },
+      "to": {
+        "id": 5267,
+        "x": 3653,
+        "y": 3519,
+        "plane": 0,
+        "aliases": [
+          5268
+        ]
+      },
+      "evidence": "Trapdoor (Ectofuntus)",
+      "option": "Climb-up",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (ahoy_ladder_from_cellar) and checked on the map."
+    },
+    {
+      "place": "The Green Ghost's brewery, Port Phasmatys",
+      "from": {
+        "id": 7434,
+        "x": 3681,
+        "y": 3498,
+        "plane": 0,
+        "aliases": [
+          7435
+        ]
+      },
+      "to": {
+        "id": 7433,
+        "x": 3682,
+        "y": 9962,
+        "plane": 0
+      },
+      "evidence": "Trapdoor (The Green Ghost)",
+      "option": "Climb-down",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (phasmatys_brewery_ladder) and checked on the map."
+    },
+    {
+      "place": "The Green Ghost's brewery, Port Phasmatys",
+      "from": {
+        "id": 7433,
+        "x": 3682,
+        "y": 9962,
+        "plane": 0
+      },
+      "to": {
+        "id": 7434,
+        "x": 3681,
+        "y": 3498,
+        "plane": 0,
+        "aliases": [
+          7435
+        ]
+      },
+      "evidence": "Trapdoor (The Green Ghost)",
+      "option": "Climb-up",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (phasmatys_brewery_ladder) and checked on the map."
+    },
+    {
+      "place": "Piscatoris summoning cave",
+      "from": {
+        "id": 28741,
+        "x": 2328,
+        "y": 3645,
+        "plane": 0,
+        "aliases": [
+          28742
+        ]
+      },
+      "to": {
+        "id": 28743,
+        "x": 2333,
+        "y": 10016,
+        "plane": 0
+      },
+      "evidence": "Trapdoor (Piscatoris summoning cave)",
+      "option": "Climb-down",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (wolf_fishing_colony_underground_ladder) and checked on the map."
+    },
+    {
+      "place": "Piscatoris summoning cave",
+      "from": {
+        "id": 28743,
+        "x": 2333,
+        "y": 10016,
+        "plane": 0
+      },
+      "to": {
+        "id": 28741,
+        "x": 2328,
+        "y": 3645,
+        "plane": 0,
+        "aliases": [
+          28742
+        ]
+      },
+      "evidence": "Trapdoor (Piscatoris summoning cave)",
+      "option": "Climb-up",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (wolf_fishing_colony_underground_ladder) and checked on the map."
+    },
+    {
+      "place": "Champions' Guild basement",
+      "from": {
+        "id": 10558,
+        "x": 3190,
+        "y": 3355,
+        "plane": 0,
+        "aliases": [
+          10559
+        ]
+      },
+      "to": {
+        "id": 10560,
+        "x": 3190,
+        "y": 9766,
+        "plane": 0
+      },
+      "evidence": "Trapdoor (Champions' Arena)",
+      "option": "Climb-down",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (champions_ladderup) and checked on the map. The 33 quest points are asked at the guild's door, not here (wiki Champions' Guild, revision 37337954)."
+    },
+    {
+      "place": "Champions' Guild basement",
+      "from": {
+        "id": 10560,
+        "x": 3190,
+        "y": 9766,
+        "plane": 0
+      },
+      "to": {
+        "id": 10558,
+        "x": 3190,
+        "y": 3355,
+        "plane": 0,
+        "aliases": [
+          10559
+        ]
+      },
+      "evidence": "Trapdoor (Champions' Arena)",
+      "option": "Climb-up",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (champions_ladderup) and checked on the map. The 33 quest points are asked at the guild's door, not here (wiki Champions' Guild, revision 37337954)."
+    },
+    {
+      "place": "Rogues' Den, Taverley",
+      "from": {
+        "id": 66518,
+        "x": 2897,
+        "y": 3447,
+        "plane": 0
+      },
+      "to": {
+        "id": 7258,
+        "x": 3047,
+        "y": 4972,
+        "plane": 0
+      },
+      "evidence": "Trapdoor (Rogues' Den)",
+      "option": "Open",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (roguesden_passage_to_pub) and checked on the map."
+    },
+    {
+      "place": "Rogues' Den, Taverley",
+      "from": {
+        "id": 7258,
+        "x": 3047,
+        "y": 4972,
+        "plane": 0
+      },
+      "to": {
+        "id": 66518,
+        "x": 2897,
+        "y": 3447,
+        "plane": 0
+      },
+      "evidence": "Trapdoor (Rogues' Den)",
+      "option": "Enter",
+      "note": "The wiki has the way in; that it comes out at this ladder is DERIVED from the ladder's name in the cache (roguesden_passage_to_pub) and checked on the map."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104425,
+        "x": 2848,
+        "y": 3519,
+        "plane": 1
+      },
+      "to": {
+        "id": 104424,
+        "x": 2848,
+        "y": 9919,
+        "plane": 0
+      },
+      "evidence": "Ladder (Ice Queen's lair)",
+      "option": "Climb down",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104424,
+        "x": 2848,
+        "y": 9919,
+        "plane": 0
+      },
+      "to": {
+        "id": 104425,
+        "x": 2848,
+        "y": 3519,
+        "plane": 1
+      },
+      "evidence": "Ladder (Ice Queen's lair)",
+      "option": "Climb up",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104425,
+        "x": 2855,
+        "y": 3517,
+        "plane": 1
+      },
+      "to": {
+        "id": 104424,
+        "x": 2857,
+        "y": 9917,
+        "plane": 0
+      },
+      "evidence": "Ladder (Ice Queen's lair)",
+      "option": "Climb down",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104424,
+        "x": 2857,
+        "y": 9917,
+        "plane": 0
+      },
+      "to": {
+        "id": 104425,
+        "x": 2855,
+        "y": 3517,
+        "plane": 1
+      },
+      "evidence": "Ladder (Ice Queen's lair)",
+      "option": "Climb up",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104425,
+        "x": 2825,
+        "y": 3510,
+        "plane": 2
+      },
+      "to": {
+        "id": 104424,
+        "x": 2827,
+        "y": 9910,
+        "plane": 0
+      },
+      "evidence": "Ladder (Ice Queen's lair)",
+      "option": "Climb down",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104424,
+        "x": 2827,
+        "y": 9910,
+        "plane": 0
+      },
+      "to": {
+        "id": 104425,
+        "x": 2825,
+        "y": 3510,
+        "plane": 2
+      },
+      "evidence": "Ladder (Ice Queen's lair)",
+      "option": "Climb up",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104425,
+        "x": 2857,
+        "y": 3519,
+        "plane": 1
+      },
+      "to": {
+        "id": 104424,
+        "x": 2859,
+        "y": 9919,
+        "plane": 0
+      },
+      "evidence": "Ladder (Ice Queen's lair)",
+      "option": "Climb down",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104424,
+        "x": 2859,
+        "y": 9919,
+        "plane": 0
+      },
+      "to": {
+        "id": 104425,
+        "x": 2857,
+        "y": 3519,
+        "plane": 1
+      },
+      "evidence": "Ladder (Ice Queen's lair)",
+      "option": "Climb up",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104425,
+        "x": 2822,
+        "y": 3507,
+        "plane": 2
+      },
+      "to": {
+        "id": 104424,
+        "x": 2824,
+        "y": 9907,
+        "plane": 0
+      },
+      "evidence": "Ladder (Ice Queen's lair)",
+      "option": "Climb down",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104424,
+        "x": 2824,
+        "y": 9907,
+        "plane": 0
+      },
+      "to": {
+        "id": 104425,
+        "x": 2822,
+        "y": 3507,
+        "plane": 2
+      },
+      "evidence": "Ladder (Ice Queen's lair)",
+      "option": "Climb up",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104425,
+        "x": 2845,
+        "y": 3516,
+        "plane": 1
+      },
+      "to": {
+        "id": 104424,
+        "x": 2845,
+        "y": 9916,
+        "plane": 0
+      },
+      "evidence": "Ladder (Ice Queen's lair)",
+      "option": "Climb down",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104424,
+        "x": 2845,
+        "y": 9916,
+        "plane": 0
+      },
+      "to": {
+        "id": 104425,
+        "x": 2845,
+        "y": 3516,
+        "plane": 1
+      },
+      "evidence": "Ladder (Ice Queen's lair)",
+      "option": "Climb up",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104425,
+        "x": 2848,
+        "y": 3513,
+        "plane": 1
+      },
+      "to": {
+        "id": 104424,
+        "x": 2848,
+        "y": 9913,
+        "plane": 0
+      },
+      "evidence": "Ladder (Ice Queen's lair)",
+      "option": "Climb down",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Ice Queen's lair",
+      "from": {
+        "id": 104424,
+        "x": 2848,
+        "y": 9913,
+        "plane": 0
+      },
+      "to": {
+        "id": 104425,
+        "x": 2848,
+        "y": 3513,
+        "plane": 1
+      },
+      "evidence": "Ladder (Ice Queen's lair)",
+      "option": "Climb up",
+      "note": "DERIVED pair: the wiki has the tiles of all eight ladders down; each has one ladder up 6400 tiles north of it and 0 or 2 east, and no other."
+    },
+    {
+      "place": "Goblin Village gatehouse",
+      "from": {
+        "id": 77963,
+        "x": 2954,
+        "y": 3496,
+        "plane": 0
+      },
+      "to": {
+        "id": 77966,
+        "x": 2954,
+        "y": 3496,
+        "plane": 2
+      },
+      "option": "Climb-up",
+      "evidence": "map",
+      "note": "DERIVED pair: two floors apart on the same tile, with no ladder on the floor between."
+    },
+    {
+      "place": "Goblin Village gatehouse",
+      "from": {
+        "id": 77966,
+        "x": 2954,
+        "y": 3496,
+        "plane": 2
+      },
+      "to": {
+        "id": 77963,
+        "x": 2954,
+        "y": 3496,
+        "plane": 0
+      },
+      "option": "Climb-down",
+      "evidence": "map",
+      "note": "DERIVED pair: two floors apart on the same tile, with no ladder on the floor between."
+    }
+  ]
+}

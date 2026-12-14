@@ -1,0 +1,31 @@
+{
+ "about": "What the runes ask for and give at their altars. `period`: each time the level passes another multiple of it, every essence gives one rune more. `exactly`: there is no chance of one more before that level. `essence`: the least kind that will do.",
+ "licence": "RuneScape Wiki, CC BY-NC-SA 3.0 (https://runescape.wiki); kept apart from the code",
+ "evidence": {
+  "page": {
+   "revision": 952,
+   "source": "RuneScape Wiki \"Runecrafting\" revision 37311075: the tables of runes, of multiple runes and of tiaras",
+   "confidence": "DOCUMENTED"
+  }
+ },
+ "records": [
+  {"rune": 556, "name": "Air rune", "altar": 2478, "level": 1, "xp": 5, "period": 11, "essence": "rune", "tiaraXp": 25, "evidence": "page"},
+  {"rune": 558, "name": "Mind rune", "altar": 2479, "level": 1, "xp": 5.5, "period": 14, "essence": "rune", "tiaraXp": 27.5, "evidence": "page"},
+  {"rune": 555, "name": "Water rune", "altar": 2480, "level": 5, "xp": 6, "period": 19, "essence": "rune", "tiaraXp": 30, "evidence": "page"},
+  {"rune": 557, "name": "Earth rune", "altar": 2481, "level": 9, "xp": 6.5, "period": 26, "essence": "rune", "tiaraXp": 32.5, "evidence": "page"},
+  {"rune": 554, "name": "Fire rune", "altar": 2482, "level": 14, "xp": 7, "period": 35, "essence": "rune", "tiaraXp": 35, "evidence": "page"},
+  {"rune": 559, "name": "Body rune", "altar": 2483, "level": 20, "xp": 7.5, "period": 46, "essence": "rune", "tiaraXp": 37.5, "evidence": "page"},
+  {"rune": 564, "name": "Cosmic rune", "altar": 2484, "level": 27, "xp": 8, "period": 59, "essence": "pure", "tiaraXp": 40, "evidence": "page"},
+  {"rune": 562, "name": "Chaos rune", "altar": 2487, "level": 35, "xp": 8.5, "period": 74, "essence": "pure", "tiaraXp": 42.5, "evidence": "page"},
+  {"rune": 9075, "name": "Astral rune", "altar": 17010, "level": 40, "xp": 8.7, "period": 82, "essence": "pure", "evidence": "page"},
+  {"rune": 561, "name": "Nature rune", "altar": 2486, "level": 44, "xp": 9, "period": 91, "essence": "pure", "tiaraXp": 45, "evidence": "page"},
+  {"rune": 563, "name": "Law rune", "altar": 2485, "level": 54, "xp": 9.5, "period": 110, "essence": "pure", "tiaraXp": 47.5, "evidence": "page"},
+  {"rune": 560, "name": "Death rune", "altar": 2488, "level": 65, "xp": 10, "period": 131, "essence": "pure", "tiaraXp": 50, "evidence": "page"},
+  {"rune": 565, "name": "Blood rune", "altar": 30624, "level": 77, "xp": 10.5, "period": 154, "essence": "pure", "tiaraXp": 52.5, "evidence": "page"},
+  {"rune": 58450, "name": "Time rune", "altar": 132584, "level": 100, "xp": 15.5, "period": 198, "essence": "pure", "evidence": "page"},
+  {"rune": 55337, "name": "Spirit rune", "altar": 127380, "level": 1, "xp": 11, "period": 11, "essence": "impure", "evidence": "page"},
+  {"rune": 55338, "name": "Bone rune", "altar": 127381, "level": 20, "xp": 15, "period": 46, "essence": "impure", "evidence": "page"},
+  {"rune": 55339, "name": "Flesh rune", "altar": 127382, "level": 40, "xp": 18, "period": 82, "essence": "impure", "evidence": "page"},
+  {"rune": 55340, "name": "Miasma rune", "altar": 127383, "level": 60, "xp": 20, "period": 120, "exactly": true, "essence": "impure", "evidence": "page"}
+ ]
+}

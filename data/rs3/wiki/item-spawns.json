@@ -1,0 +1,21 @@
+{
+ "about": "Items that lie in the world and are back `every` so many ticks after someone takes them.",
+ "licence": "RuneScape Wiki, CC BY-NC-SA 3.0 (https://runescape.wiki); kept apart from the code",
+ "evidence": {
+  "egg": {"revision": 952, "source": "RuneScape Wiki \"Egg\" revision 37240437", "confidence": "DOCUMENTED"},
+  "bucket": {"revision": 952, "source": "RuneScape Wiki \"Bucket\" revision 37239581", "confidence": "DOCUMENTED"},
+  "pot": {"revision": 952, "source": "RuneScape Wiki \"Empty pot\" revision 37239445", "confidence": "DOCUMENTED"},
+  "pot in the mill": {"revision": 952, "source": "RuneScape Wiki \"Mill Lane Mill\" revision 37109893: every 60 seconds", "confidence": "DOCUMENTED"},
+  "guess": {"revision": 952, "source": "ours", "confidence": "UNRESOLVED", "note": "nobody wrote down how long it takes; the 60 seconds of the pot in the mill"}
+ },
+ "records": [
+  {"name": "Egg", "item": 1944, "x": 3209, "y": 3286, "plane": 0, "every": 100, "evidence": {"rest": "egg", "every": "guess"}},
+  {"name": "Egg", "item": 1944, "x": 3226, "y": 3301, "plane": 0, "every": 100, "evidence": {"rest": "egg", "every": "guess"}},
+  {"name": "Egg", "item": 1944, "x": 3229, "y": 3299, "plane": 0, "every": 100, "evidence": {"rest": "egg", "every": "guess"}},
+  {"name": "Bucket", "item": 1925, "x": 3225, "y": 3294, "plane": 0, "every": 100, "evidence": {"rest": "bucket", "every": "guess"}},
+  {"name": "Bucket", "item": 1925, "x": 3262, "y": 3277, "plane": 0, "every": 100, "evidence": {"rest": "bucket", "every": "guess"}},
+  {"name": "Bucket", "item": 1925, "x": 3216, "y": 9625, "plane": 0, "every": 100, "evidence": {"rest": "bucket", "every": "guess"}},
+  {"name": "Empty pot", "item": 1931, "x": 3209, "y": 3214, "plane": 0, "every": 100, "evidence": {"rest": "pot", "every": "guess"}},
+  {"name": "Empty pot", "item": 1931, "x": 3167, "y": 3310, "plane": 0, "every": 100, "evidence": {"rest": "pot", "every": "pot in the mill"}}
+ ]
+}

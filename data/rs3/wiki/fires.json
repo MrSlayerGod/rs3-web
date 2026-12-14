@@ -1,0 +1,43 @@
+{
+  "about": "Logs to burn: the level, the experience of lighting them and of adding them to a fire, the ticks a fire lasts and from one log to the next, and the minutes that five of them raise life points.",
+  "licence": "CC BY-NC-SA 3.0",
+  "evidence": {
+    "page": {
+      "revision": 952,
+      "source": "wiki Firemaking, revision 37237954; Bonfire, revision 37330580",
+      "confidence": "DOCUMENTED"
+    },
+    "cache": {
+      "revision": 952,
+      "source": "cache 20261212: the game's own names of locs (archive 67): bonfire_oak, bonfire_willow ...",
+      "confidence": "DOCUMENTED"
+    },
+    "burns": {
+      "revision": 952,
+      "source": "wiki Bonfire, revision 37330580, in seconds",
+      "confidence": "UNRESOLVED",
+      "note": "The page calls its times approximate. The fire of the tutorial lasts 119 ticks (T266 to T385), where the page has 200 for such logs; whether that is only so there is not known."
+    },
+    "elder": {
+      "revision": 952,
+      "source": "wiki Bonfire, revision 37330580",
+      "confidence": "UNRESOLVED",
+      "note": "The wiki's pages differ: 434.3, 444.5 and 450."
+    }
+  },
+  "records": [
+    {"name":"logs","log":1511,"level":1,"xp":40,"burns":200,"fire":70755,"adding":50,"every":10,"minutes":6,"evidence":{"burns":"burns","fire":"cache","rest":"page"}},
+    {"name":"achey","log":2862,"level":1,"xp":40,"fire":70756,"adding":50,"minutes":6,"evidence":{"fire":"cache","rest":"page"}},
+    {"name":"oak","log":1521,"level":15,"xp":60,"burns":233,"fire":70757,"adding":85,"every":6,"minutes":12,"evidence":{"burns":"burns","fire":"cache","rest":"page"}},
+    {"name":"willow","log":1519,"level":30,"xp":90,"burns":283,"fire":70758,"adding":105,"every":6,"minutes":18,"evidence":{"burns":"burns","fire":"cache","rest":"page"}},
+    {"name":"teak","log":6333,"level":35,"xp":105,"burns":317,"fire":70759,"adding":120,"minutes":24,"evidence":{"burns":"burns","fire":"cache","rest":"page"}},
+    {"name":"arctic pine","log":10810,"level":42,"xp":125,"burns":333,"fire":70760,"adding":130,"minutes":30,"evidence":{"burns":"burns","fire":"cache","rest":"page"}},
+    {"name":"maple","log":1517,"level":45,"xp":135.5,"burns":350,"fire":70761,"adding":141,"every":5,"minutes":36,"evidence":{"burns":"burns","fire":"cache","rest":"page"}},
+    {"name":"acadia","log":40285,"level":47,"xp":140,"burns":383,"fire":114143,"adding":167.6,"minutes":38,"evidence":{"burns":"burns","fire":"cache","rest":"page"}},
+    {"name":"mahogany","log":6332,"level":50,"xp":157.5,"burns":400,"fire":70762,"adding":180,"minutes":42,"evidence":{"burns":"burns","fire":"cache","rest":"page"}},
+    {"name":"eucalyptus","log":12581,"level":58,"xp":193.5,"burns":450,"fire":70763,"adding":195,"minutes":48,"evidence":{"burns":"burns","fire":"cache","rest":"page"}},
+    {"name":"yew","log":1515,"level":60,"xp":202.5,"burns":500,"fire":70764,"adding":220,"every":5,"minutes":54,"evidence":{"burns":"burns","fire":"cache","rest":"page"}},
+    {"name":"magic","log":1513,"level":75,"xp":303.8,"burns":550,"fire":70765,"adding":309.5,"every":5,"minutes":60,"evidence":{"burns":"burns","fire":"cache","rest":"page"}},
+    {"name":"elder","log":29556,"level":90,"xp":434.3,"burns":600,"fire":87548,"adding":449,"every":5,"minutes":66,"evidence":{"xp":"elder","burns":"burns","fire":"cache","rest":"page"}}
+  ]
+}

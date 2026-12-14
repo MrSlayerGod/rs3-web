@@ -1,0 +1,47 @@
+{
+ "about": "Experience of one go (`xp`) where the cache's number can't be read like that of other recipes. Without `xp` nobody knows it, and the thing can't be made. Written by hand.",
+ "licence": "RuneScape Wiki, CC BY-NC-SA 3.0 (https://runescape.wiki); kept apart from the code",
+ "evidence": {
+  "goes": {
+   "revision": 952,
+   "source": "RuneScape Wiki, recipe templates (Bucket:Recipe revision 36968114), of `page` as `read`",
+   "confidence": "DOCUMENTED",
+   "note": "The cache counts the experience of its other bolts and arrows for each one made (item param 3037 is 0); these lack that param, and the wiki has the points for each of them too."
+  },
+  "long": {
+   "revision": 952,
+   "source": "RuneScape Wiki, recipe templates (Bucket:Recipe revision 36968114), against item param 2697 of cache 20261212",
+   "confidence": "UNRESOLVED",
+   "note": "The cache has 1 or 10 points, the wiki 50 to 2,500 for the whole. The points seem to come bit by bit during the work; nobody has recorded how."
+  },
+  "daemonheim": {
+   "revision": 952,
+   "source": "item params 2653, 2697 and 3037 of cache 20261212",
+   "confidence": "UNRESOLVED",
+   "note": "Read like every other recipe they give 5,000 to 9,900 points a go; the wiki has 0.7 to 0.9 for three of them."
+  },
+  "arrows": {
+   "revision": 952,
+   "source": "RuneScape Wiki \"Promethium arrows\" revision 37245358",
+   "confidence": "UNRESOLVED",
+   "note": "The page has 337.5 points for 20 arrows, the cache makes 15."
+  }
+ },
+ "records": [
+  {"item":13280,"name":"Broad-tipped bolts","xp":30,"page":"Broad-tipped bolts","read":37243076,"evidence":"goes"},
+  {"item":50459,"name":"Alchemical hydrix dust","xp":1000,"page":"Alchemical hydrix dust","read":37260744,"evidence":"goes"},
+  {"item":16427,"name":"Novite arrows","xp":19.5,"page":"Novite arrows","read":37244758,"evidence":"goes"},
+  {"item":16432,"name":"Bathus arrows","xp":37.5,"page":"Bathus arrows","read":37245337,"evidence":"goes"},
+  {"item":16437,"name":"Marmaros arrows","xp":75,"page":"Marmaros arrows","read":37245342,"evidence":"goes"},
+  {"item":16442,"name":"Kratonite arrows","xp":112.5,"page":"Kratonite arrows","read":37245348,"evidence":"goes"},
+  {"item":16447,"name":"Fractite arrows","xp":150,"page":"Fractite arrows","read":37245349,"evidence":"goes"},
+  {"item":16457,"name":"Argonite arrows","xp":225,"page":"Argonite arrows","read":37245353,"evidence":"goes"},
+  {"item":16462,"name":"Katagon arrows","xp":262.5,"page":"Katagon arrows","read":37245356,"evidence":"goes"},
+  {"item":16467,"name":"Gorgonite arrows","xp":300,"page":"Gorgonite arrows","read":37245357,"evidence":"goes"},
+  {"item":21581,"name":"Blisterwood stake","xp":100,"page":"Blisterwood stake","read":37247473,"evidence":"goes"},
+  {"item":28575,"name":"Off-hand blisterwood stake","xp":100,"page":"Off-hand blisterwood stake","read":37249421,"evidence":"goes"},
+  {"items":[57457,57458,57460,57461,58113,58114,58117,58120,58121,58122,58124,58125,58126,58128,58145,58148,58149,58223,59075,59078,59081,59085,59087,59089,60529,60532,60535,60540,60541,60543],"name":"masterwork and moonstone steps of 500 to 1050 ticks","evidence":"long"},
+  {"items":[17780,17781,17782,17783,17784,17788,61419,61420,61421],"name":"runes of Daemonheim","evidence":"daemonheim"},
+  {"items":[16472],"name":"Promethium arrows","evidence":"arrows"}
+ ]
+}

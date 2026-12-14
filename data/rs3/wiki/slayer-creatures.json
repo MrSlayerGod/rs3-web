@@ -1,0 +1,27 @@
+{
+ "about": "Slayer experience for killing one on a task.",
+ "licence": "RuneScape Wiki, CC BY-NC-SA 3.0 (https://runescape.wiki); kept apart from the code",
+ "evidence": {
+  "page": {
+   "revision": 952,
+   "source": "RuneScape Wiki, the infobox of each `page` at revision `read`, e.g. \"Chicken\" revision 37338189; collected in the owner's OpenRS notes, chicken and cow read again on 2026-12-13",
+   "confidence": "DOCUMENTED"
+  }
+ },
+ "records": [
+  {"npcs": [41, 1017], "xp": 19.4, "page": "Chicken", "read": 37338189, "evidence": "page"},
+  {"npcs": [81, 14997, 14998, 14999], "xp": 19.4, "page": "Cow", "read": 37337257, "evidence": "page"},
+  {"npcs": [2310, 30874], "xp": 19.4, "page": "Calf", "read": 37141921, "evidence": "page"},
+  {"npcs": [27733], "xp": 19.8, "page": "Swamp frog", "read": 37145390, "evidence": "page"},
+  {"npcs": [11232, 11234, 11236, 11238, 11240, 12353, 12355, 12357], "xp": 19, "page": "Goblin (Lumbridge)", "read": 37143270, "evidence": "page"},
+  {"npcs": [47], "xp": 6.4, "page": "Rat", "read": 37166351, "evidence": "page"},
+  {"npcs": [20500, 20501], "xp": 19.8, "page": "Giant rat", "read": 37153107, "evidence": "page"},
+  {"npcs": [61], "xp": 6.4, "page": "Spider", "read": 37145366, "evidence": "page"},
+  {"npcs": [412], "xp": 8.2, "page": "Bat", "read": 37138430, "evidence": "page"},
+  {"npcs": [104, 5349, 5350, 5351, 5352], "xp": 10.6, "page": "Ghost", "read": 37144086, "evidence": "page"},
+  {"npcs": [5304, 5305, 5306], "xp": 8, "page": "Zombie", "read": 37125135, "evidence": "page"},
+  {"npcs": [90, 5333], "xp": 8.8, "page": "Skeleton", "read": 37188293, "evidence": "page"},
+  {"npcs": [1832], "xp": 18, "page": "Cave bug", "read": 37123987, "evidence": "page"},
+  {"npcs": [1831], "xp": 29, "page": "Cave slime", "read": 37139622, "evidence": "page"}
+ ]
+}
